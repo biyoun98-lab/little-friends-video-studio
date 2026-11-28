@@ -1,10 +1,59 @@
 {
-  "updated_at": "2026-11-28T15:13:12.305Z",
+  "updated_at": "2026-11-28T23:26:56.322Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 27,
   "channels_failed": [],
   "videos": [
+    {
+      "channel": "Pinkfong – Baby Shark",
+      "title": "Baby Shark Dance in Winter Time ❄️ | Best Winter Songs for Kids | Compilation | Pinkfong Official",
+      "published": "2026-11-28T23:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=UIpdDDZHmac",
+      "videoId": "UIpdDDZHmac"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "Duck Duck Goose 🦆 Don't Catch It 🦆",
+      "published": "2026-11-28T22:54:03+00:00",
+      "url": "https://www.youtube.com/watch?v=e6wJf4spXeg",
+      "videoId": "e6wJf4spXeg"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "ABC Song for Toddlers | A–Z Uppercase Bakery Letters #abcsong #alphabetsong #learnabc #abcs #kids",
+      "published": "2026-11-28T21:45:08+00:00",
+      "url": "https://www.youtube.com/watch?v=ZP3Y6sge1R4",
+      "videoId": "ZP3Y6sge1R4"
+    },
+    {
+      "channel": "Bumble Bloom Kids",
+      "title": "Little Farmers' Big Tractor Adventure!  | Fun Kids Cartoon & Farm Song for Preschoolers",
+      "published": "2026-11-28T20:00:25+00:00",
+      "url": "https://www.youtube.com/watch?v=PBPuAMOGuO4",
+      "videoId": "PBPuAMOGuO4"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "Hold Your Breath",
+      "published": "2026-11-28T16:43:47+00:00",
+      "url": "https://www.youtube.com/watch?v=EqWaSX_Ehz0",
+      "videoId": "EqWaSX_Ehz0"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Why Is It Important to Always Tell the Truth? 💛 | Honesty for Kids",
+      "published": "2026-11-28T15:58:08+00:00",
+      "url": "https://www.youtube.com/watch?v=lfW1fp2-y50",
+      "videoId": "lfW1fp2-y50"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Baby Elephant Day 🐘🌈 | Cute Elephant Song for Kids | Fun Animal Adventure & Preschool Learning",
+      "published": "2026-11-28T15:30:09+00:00",
+      "url": "https://www.youtube.com/watch?v=_ykxOa4oUWo",
+      "videoId": "_ykxOa4oUWo"
+    },
     {
       "channel": "Playful Animals",
       "title": "Wroom Wroom Tiger Cub 🐯🚗 | Fun Tiger Car Song for Kids | Animal Adventure & Preschool Learning",
@@ -98,7 +147,7 @@
     },
     {
       "channel": "Kidz Toons",
-      "title": "What Happens When You Make Super Soap Bubbles? 🧼🫧 #shorts",
+      "title": "What Happens When the Germs Get Caught in Soap? 🫧✨ #shorts",
       "published": "2026-11-28T12:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=qjplAdzOMIE",
       "videoId": "qjplAdzOMIE"
@@ -188,25 +237,11 @@
       "videoId": "mOUpTWXMitM"
     },
     {
-      "channel": "Playful Animals",
-      "title": "Music Beats Parade 🎵🥁🎉 | Fun Music Song for Kids | Rhythm, Dance & Preschool Learning",
-      "published": "2026-11-28T08:00:03+00:00",
-      "url": "https://www.youtube.com/watch?v=itmlO5vDtjA",
-      "videoId": "itmlO5vDtjA"
-    },
-    {
       "channel": "ChuChu TV",
       "title": "How to Draw Exotic Animals for Kids | Unicorn, Gorilla & More Easy Drawing | 24 Min | ChuChu TV",
       "published": "2026-11-28T07:00:21+00:00",
       "url": "https://www.youtube.com/watch?v=6hebh43YDIc",
       "videoId": "6hebh43YDIc"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Why Should Kids Wait Their Turn? 🚶‍♂️ | Good Manners for Kids",
-      "published": "2026-11-28T05:04:10+00:00",
-      "url": "https://www.youtube.com/watch?v=DTU8Kui8sVw",
-      "videoId": "DTU8Kui8sVw"
     },
     {
       "channel": "MoodNMotion",
@@ -986,13 +1021,6 @@
       "videoId": "JCJEeLhD0CQ"
     },
     {
-      "channel": "Bee TV",
-      "title": "In this town | Lost & Found 🔔 Don't Come Looking",
-      "published": "2026-11-23T16:16:19+00:00",
-      "url": "https://www.youtube.com/watch?v=yK5wghZE3Fo",
-      "videoId": "yK5wghZE3Fo"
-    },
-    {
       "channel": "Bunny ABC Kids",
       "title": "How to Help a Sad Friend ❤️ | Kindness and Friendship for Kids",
       "published": "2026-11-23T15:48:12+00:00",
@@ -1110,13 +1138,6 @@
       "published": "2026-11-23T01:34:17+00:00",
       "url": "https://www.youtube.com/watch?v=dPdL7Uc0ldw",
       "videoId": "dPdL7Uc0ldw"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "Meet the CRAZIEST Family in Roblox 😂 Roblox Life – New Animated Sitcom #shorts",
-      "published": "2026-11-23T01:00:22+00:00",
-      "url": "https://www.youtube.com/watch?v=spdq5aeAU-8",
-      "videoId": "spdq5aeAU-8"
     },
     {
       "channel": "Pip the Kiwi",
@@ -1299,13 +1320,6 @@
       "published": "2026-11-21T15:00:39+00:00",
       "url": "https://www.youtube.com/watch?v=pqEU5J-pN48",
       "videoId": "pqEU5J-pN48"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "Lab ABC Song for Toddlers | Learn Uppercase & Lowercase Laboratory Alphabet A to Z",
-      "published": "2026-11-21T13:30:39+00:00",
-      "url": "https://www.youtube.com/watch?v=Ce23iQfeZms",
-      "videoId": "Ce23iQfeZms"
     },
     {
       "channel": "ZOOZIVA TV",
@@ -1635,13 +1649,6 @@
       "published": "2026-11-18T15:00:06+00:00",
       "url": "https://www.youtube.com/watch?v=vnPYdGPbBZc",
       "videoId": "vnPYdGPbBZc"
-    },
-    {
-      "channel": "Bumble Bloom Kids",
-      "title": "Baby's Funniest Diaper Bag Ever!  Funny Baby & Daddy Cartoon | 3D Kids Animation",
-      "published": "2026-11-18T14:13:15+00:00",
-      "url": "https://www.youtube.com/watch?v=-XOfNMAtno4",
-      "videoId": "-XOfNMAtno4"
     },
     {
       "channel": "Kiddies Kito World",
@@ -2034,13 +2041,6 @@
       "published": "2026-11-14T14:53:32+00:00",
       "url": "https://www.youtube.com/watch?v=V3pgQPHS_7I",
       "videoId": "V3pgQPHS_7I"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "All Your Favorite Baby Shark Videos and Games, All in One Place!ㅣBaby Shark World for Kids App",
-      "published": "2026-11-14T12:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=9CsRKWkcSmc",
-      "videoId": "9CsRKWkcSmc"
     },
     {
       "channel": "ZOOZIVA TV",
