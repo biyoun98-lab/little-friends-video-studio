@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:03:48.139Z",
+  "updated_at": "2026-11-30T06:50:57.447Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 27,
@@ -7,24 +7,157 @@
   "videos": [
     {
       "channel": "Playful Animals",
-      "title": "Baby Elephant Day 🐘🌈🎶 | Cute Elephant Song for Kids | Fun Animal Adventure & Preschool Learning",
-      "published": "2026-11-29T16:30:30+00:00",
-      "url": "https://www.youtube.com/watch?v=QdznJfclss4",
-      "videoId": "QdznJfclss4"
+      "title": "Learning 123 Farm 🚜🐄🔢 | Counting Song for Kids | Fun Farm Animals & Preschool Learning",
+      "published": "2026-11-30T06:45:27+00:00",
+      "url": "https://www.youtube.com/watch?v=SJdP_p1Y2FY",
+      "videoId": "SJdP_p1Y2FY"
     },
     {
       "channel": "Playful Animals",
-      "title": "Wroom Wroom Tiger Cub 🐯🚗🌴 | Fun Tiger Song for Kids | Cute Animal Adventure & Preschool Learning",
-      "published": "2026-11-29T16:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=xPJA-f4VEpg",
-      "videoId": "xPJA-f4VEpg"
+      "title": "Baby Duck River Boat 🦆🚤🌈 | Fun Boat Song for Kids | Cute Duck Adventure & Preschool Learning",
+      "published": "2026-11-30T06:30:14+00:00",
+      "url": "https://www.youtube.com/watch?v=LSuUILmLO-g",
+      "videoId": "LSuUILmLO-g"
     },
     {
       "channel": "Playful Animals",
-      "title": "Learn ABC Baby Bus 🚌🔤🌈 | Alphabet Song for Kids | Fun ABC Learning & Preschool Adventure",
-      "published": "2026-11-29T15:30:27+00:00",
-      "url": "https://www.youtube.com/watch?v=-3wXlkpINMY",
-      "videoId": "-3wXlkpINMY"
+      "title": "Learn ABC Car Parade 🚗🔤🎉 | Alphabet Song for Kids | Fun ABC Learning & Preschool Adventure",
+      "published": "2026-11-30T06:15:08+00:00",
+      "url": "https://www.youtube.com/watch?v=-NdTIc7U2NI",
+      "videoId": "-NdTIc7U2NI"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Why Should Kids Never Play with Sharp Objects? ✂️ | Safety Rules for Kids",
+      "published": "2026-11-30T06:02:43+00:00",
+      "url": "https://www.youtube.com/watch?v=WSnCCWbf_hk",
+      "videoId": "WSnCCWbf_hk"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Zoom Zoom Zebra Van 🦓🚐🎶 | Fun Vehicle Song for Kids | Cute Zebra Adventure & Preschool Learning",
+      "published": "2026-11-30T06:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=hiw_J6s4V7A",
+      "videoId": "hiw_J6s4V7A"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Baby Goat Glow Show 🐐✨🎶 | Cute Farm Animal Song for Kids | Fun Nursery Rhyme & Preschool Learning",
+      "published": "2026-11-30T05:45:17+00:00",
+      "url": "https://www.youtube.com/watch?v=_C_VUy7hTmY",
+      "videoId": "_C_VUy7hTmY"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Learning 123 Bus Ride 🚌🔢🎶 | Counting Song for Kids | Fun Numbers & Preschool Learning",
+      "published": "2026-11-30T05:30:06+00:00",
+      "url": "https://www.youtube.com/watch?v=AoOodk9P-E8",
+      "videoId": "AoOodk9P-E8"
+    },
+    {
+      "channel": "Kidz Toons",
+      "title": "Can You Count to 100 on a Rainbow Train? 🚂🌈 | Numbers Song 1–100 | Kidz Toons",
+      "published": "2026-11-30T05:25:00+00:00",
+      "url": "https://www.youtube.com/watch?v=1Hd4gzMS5w4",
+      "videoId": "1Hd4gzMS5w4"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Toot Toot Tiger Cub 🐯🚗🎵 | Fun Tiger Song for Kids | Cute Animal Car Adventure",
+      "published": "2026-11-30T05:15:35+00:00",
+      "url": "https://www.youtube.com/watch?v=tfMoA4wmnmE",
+      "videoId": "tfMoA4wmnmE"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Learn Music With Cow 🐄🎵🎶 | Fun Musical Learning Song for Kids | Farm Music Adventure",
+      "published": "2026-11-30T05:00:17+00:00",
+      "url": "https://www.youtube.com/watch?v=jFh8tYGST5Q",
+      "videoId": "jFh8tYGST5Q"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Beep Beep Panda Ride 🐼🚗🎵 | Fun Car Song for Kids | Cute Panda Adventure & Preschool Learning",
+      "published": "2026-11-30T04:45:03+00:00",
+      "url": "https://www.youtube.com/watch?v=oX0ElLjODjo",
+      "videoId": "oX0ElLjODjo"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Magic Baby Deer Star 🦌⭐✨ | Magical Deer Song for Kids | Fun Nursery Rhyme & Preschool Adventure",
+      "published": "2026-11-30T04:30:34+00:00",
+      "url": "https://www.youtube.com/watch?v=xi7aDiwSlww",
+      "videoId": "xi7aDiwSlww"
+    },
+    {
+      "channel": "Indra Bikin Rusuh",
+      "title": "Indra Kena Razia, Malah Buka Koper Seserahan Buat Polwan! 😂 #shorts",
+      "published": "2026-11-30T04:30:07+00:00",
+      "url": "https://www.youtube.com/watch?v=PVeJFoEWZok",
+      "videoId": "PVeJFoEWZok"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Learning 123 Rocket 🚀🔢🌟 | Counting Song for Kids | Fun Numbers & Preschool Learning",
+      "published": "2026-11-30T04:15:12+00:00",
+      "url": "https://www.youtube.com/watch?v=WWJ7_RuBT6I",
+      "videoId": "WWJ7_RuBT6I"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Why Should Kids Never Throw Trash on the Ground? 🗑️ | Keep Our Environment Clean",
+      "published": "2026-11-30T04:08:55+00:00",
+      "url": "https://www.youtube.com/watch?v=34honlSDuGE",
+      "videoId": "34honlSDuGE"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Ding Ding Tram Parade 🚋🎶🌈 | Fun Tram Song for Kids | Colorful City Ride & Preschool Learning",
+      "published": "2026-11-30T04:00:35+00:00",
+      "url": "https://www.youtube.com/watch?v=GT2d1nOTGH8",
+      "videoId": "GT2d1nOTGH8"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Baby Pony Sky Ride 🐴☁️🌈 | Fun Pony Song for Kids | Magical Sky Adventure & Preschool Learning",
+      "published": "2026-11-30T03:45:29+00:00",
+      "url": "https://www.youtube.com/watch?v=pWaHY_5TaQ8",
+      "videoId": "pWaHY_5TaQ8"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Learn ABC Train Fun 🚂🔤🌈 | Alphabet Song for Kids | Preschool ABC Learning Adventure",
+      "published": "2026-11-30T03:30:38+00:00",
+      "url": "https://www.youtube.com/watch?v=jN62ndY70ks",
+      "videoId": "jN62ndY70ks"
+    },
+    {
+      "channel": "Playful Animals",
+      "title": "Swish Swish Swan Ship 🦢🚢🌊 | Fun Boat Song for Kids | Magical Water Adventure & Preschool Learning",
+      "published": "2026-11-30T03:15:29+00:00",
+      "url": "https://www.youtube.com/watch?v=aIhtI0-3xtw",
+      "videoId": "aIhtI0-3xtw"
+    },
+    {
+      "channel": "Pip the Kiwi",
+      "title": "Baby Vole Tries to Catch the Sound of Rain in a Jar 🌧️",
+      "published": "2026-11-30T00:15:50+00:00",
+      "url": "https://www.youtube.com/watch?v=fIleleHwT8k",
+      "videoId": "fIleleHwT8k"
+    },
+    {
+      "channel": "Pinkfong – Baby Shark",
+      "title": "A Giant Mosquito?! 🦟 Watch the Full Episode @Pinkfong #hoipoipinkfong",
+      "published": "2026-11-29T23:00:04+00:00",
+      "url": "https://www.youtube.com/watch?v=6hdBeZCuYTk",
+      "videoId": "6hdBeZCuYTk"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Railway Alphabet | Train ABC Song for Toddlers, Capital & Small Letters #abcsong #alphabetsong #abcs",
+      "published": "2026-11-29T22:15:07+00:00",
+      "url": "https://www.youtube.com/watch?v=Gngqgkt7IWU",
+      "videoId": "Gngqgkt7IWU"
     },
     {
       "channel": "Bunny ABC Kids",
@@ -34,46 +167,11 @@
       "videoId": "8dchbIj_Bf4"
     },
     {
-      "channel": "Playful Animals",
-      "title": "Clang Clang Goat Tram 🚋🐐🎵 | Fun Farm Vehicle Song Kids | Cute Animal Adventure & Preschool Learning",
-      "published": "2026-11-29T15:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=l_FF-Kl_l4M",
-      "videoId": "l_FF-Kl_l4M"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Baby Koala Friends 🐨💚🌈 | Cute Animal Song for Kids | Fun Jungle Adventure & Preschool Learning",
-      "published": "2026-11-29T14:30:13+00:00",
-      "url": "https://www.youtube.com/watch?v=BX9wNaw-jnA",
-      "videoId": "BX9wNaw-jnA"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Learning ABC Sky Ship 🚀🔤🌈 | ABC Alphabet Song for Kids | Fun Flying Adventure & Preschool Learning",
-      "published": "2026-11-29T14:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=H1dDLlzxqF8",
-      "videoId": "H1dDLlzxqF8"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Train ABC Song for Toddlers | Railway Alphabet | Uppercase & Lowercase A to Z Kids",
       "published": "2026-11-29T13:43:26+00:00",
       "url": "https://www.youtube.com/watch?v=cesk3-1hLSE",
       "videoId": "cesk3-1hLSE"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Vroom Vroom Pony Cart 🐴🛒🌈 | Fun Pony Ride Song for Kids | Cute Animal Adventure & Preschool Learning",
-      "published": "2026-11-29T13:30:17+00:00",
-      "url": "https://www.youtube.com/watch?v=eHfs9iyKrGs",
-      "videoId": "eHfs9iyKrGs"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Baby Unicorn Night 🦄🌙✨ | Magical Unicorn Song for Kids | Cute Fantasy Adventure & Bedtime Fun",
-      "published": "2026-11-29T13:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=FkIIvQY-kdQ",
-      "videoId": "FkIIvQY-kdQ"
     },
     {
       "channel": "Indra Bikin Rusuh",
@@ -83,25 +181,11 @@
       "videoId": "4nML5CXnYgE"
     },
     {
-      "channel": "Playful Animals",
-      "title": "Beep Beep Panda Ride 🐼🚗🎵 | Fun Car Song for Kids | Cute Panda Adventure & Preschool Learning",
-      "published": "2026-11-29T12:30:39+00:00",
-      "url": "https://www.youtube.com/watch?v=xcUpbHqC6ng",
-      "videoId": "xcUpbHqC6ng"
-    },
-    {
       "channel": "Kidz Toons",
       "title": "What Happens When You Crack the Mystery Egg? 🥚✨ #shorts",
       "published": "2026-11-29T12:00:16+00:00",
       "url": "https://www.youtube.com/watch?v=AO7FC3HE41s",
       "videoId": "AO7FC3HE41s"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Learn Colors Baby Car 🚗🌈🎨 | Color Song for Kids | Fun Car Adventure & Preschool Learning",
-      "published": "2026-11-29T12:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=6Wn_tgNIH6I",
-      "videoId": "6Wn_tgNIH6I"
     },
     {
       "channel": "Bee TV",
@@ -111,32 +195,11 @@
       "videoId": "EgJlBd_d7xw"
     },
     {
-      "channel": "Playful Animals",
-      "title": "Drum Beat Monkey Fun 🐵🥁🎶 | Funny Monkey Song for Kids | Jungle Music Adventure & Preschool Learning",
-      "published": "2026-11-29T11:30:27+00:00",
-      "url": "https://www.youtube.com/watch?v=CbIjv-TjVCc",
-      "videoId": "CbIjv-TjVCc"
-    },
-    {
       "channel": "Numberblocks",
       "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
       "published": "2026-11-29T11:00:37+00:00",
       "url": "https://www.youtube.com/watch?v=PgYkGjw-qSE",
       "videoId": "PgYkGjw-qSE"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Learning 123 Baby Van 🚐🔢🌈 | Counting Numbers Song Kids | Fun Vehicle Adventure & Preschool Learning",
-      "published": "2026-11-29T11:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=7lchTHGO5WU",
-      "videoId": "7lchTHGO5WU"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Choo Choo Bear Train 🐻🚂🌈 | Fun Train Song for Kids | Cute Bear Adventure & Preschool Learning",
-      "published": "2026-11-29T10:30:35+00:00",
-      "url": "https://www.youtube.com/watch?v=BoviPSEEzCY",
-      "videoId": "BoviPSEEzCY"
     },
     {
       "channel": "Indra Bikin Rusuh",
@@ -153,25 +216,11 @@
       "videoId": "61HHtaeo_MQ"
     },
     {
-      "channel": "Playful Animals",
-      "title": "Sunny Sheep Meadow 🐑🌞🌈 | Cute Sheep Song for Kids | Fun Farm Adventure & Preschool Learning",
-      "published": "2026-11-29T10:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=R1X23blxoo8",
-      "videoId": "R1X23blxoo8"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "Guess the Farm Animals! 🐮🐷🐔 | 13 Animal Silhouette Quiz for Kids | Fun Animal Guessing Game",
       "published": "2026-11-29T10:00:04+00:00",
       "url": "https://www.youtube.com/watch?v=wML2FLweMCI",
       "videoId": "wML2FLweMCI"
-    },
-    {
-      "channel": "Playful Animals",
-      "title": "Learn 123 Magic Tram 🚋🔢✨ | Fun Counting Song for Kids | Numbers 1 to 10 & Preschool Learning",
-      "published": "2026-11-29T09:30:13+00:00",
-      "url": "https://www.youtube.com/watch?v=DJCsKrtnHog",
-      "videoId": "DJCsKrtnHog"
     },
     {
       "channel": "Little Baby Bum",
@@ -692,13 +741,6 @@
       "videoId": "5vtzDLTHetY"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Bawa Helm Pengantin Buat Polwan yang Menilangnya! 😂 #shorts",
-      "published": "2026-11-26T13:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=Is6H1TCK_Hg",
-      "videoId": "Is6H1TCK_Hg"
-    },
-    {
       "channel": "Kidz Toons",
       "title": "What Happens When the Wheels Go Round? 🚌✨ #shorts",
       "published": "2026-11-26T13:00:12+00:00",
@@ -1091,13 +1133,6 @@
       "videoId": "7l90iWPjGDA"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "Why Should Kids Say Please and Thank You? ❤️ | Good Manners for Kids",
-      "published": "2026-11-24T01:20:59+00:00",
-      "url": "https://www.youtube.com/watch?v=tZ_XWLrIEhE",
-      "videoId": "tZ_XWLrIEhE"
-    },
-    {
       "channel": "Pip the Kiwi",
       "title": "Hugo the Hiccuping Hedgehog 🦔 A Squeaky Bedtime Story",
       "published": "2026-11-24T00:15:41+00:00",
@@ -1124,13 +1159,6 @@
       "published": "2026-11-23T16:54:52+00:00",
       "url": "https://www.youtube.com/watch?v=JCJEeLhD0CQ",
       "videoId": "JCJEeLhD0CQ"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "How to Help a Sad Friend ❤️ | Kindness and Friendship for Kids",
-      "published": "2026-11-23T15:48:12+00:00",
-      "url": "https://www.youtube.com/watch?v=X3kk_cFOZkg",
-      "videoId": "X3kk_cFOZkg"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1278,13 +1306,6 @@
       "published": "2026-11-22T13:17:38+00:00",
       "url": "https://www.youtube.com/watch?v=vvK2RnpYqI8",
       "videoId": "vvK2RnpYqI8"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "Bowling ABC Song for Toddlers | Learn Uppercase & Lowercase Alphabets A to Z kids",
-      "published": "2026-11-22T13:15:02+00:00",
-      "url": "https://www.youtube.com/watch?v=Nt9jsigvVTI",
-      "videoId": "Nt9jsigvVTI"
     },
     {
       "channel": "Cocomelon – Nursery Rhymes",
@@ -1693,13 +1714,6 @@
       "videoId": "rE7cbBRzsq4"
     },
     {
-      "channel": "Kidz Toons",
-      "title": "Count 41 to 60 on the Rainbow Train! 🚂🌈 | Counting Songs for Kids | Kidz Toons",
-      "published": "2026-11-18T17:30:25+00:00",
-      "url": "https://www.youtube.com/watch?v=7VVNYOEE_d4",
-      "videoId": "7VVNYOEE_d4"
-    },
-    {
       "channel": "Bubble Toon TV",
       "title": "When The Toddler Becomes A Duck! 🦆✨ #shorts #cartoon",
       "published": "2026-11-18T16:00:08+00:00",
@@ -1966,13 +1980,6 @@
       "videoId": "juKQM0RM5Nw"
     },
     {
-      "channel": "Pip the Kiwi",
-      "title": "Indie the Baby Ibis Gets Lost in the Marsh Mist | Bedtime Story",
-      "published": "2026-11-16T00:15:44+00:00",
-      "url": "https://www.youtube.com/watch?v=BfzpaVr0Yl8",
-      "videoId": "BfzpaVr0Yl8"
-    },
-    {
       "channel": "Pinkfong – Baby Shark",
       "title": "Ehehehe #ninimo #pinkfong #booyah",
       "published": "2026-11-15T23:00:35+00:00",
@@ -2055,13 +2062,6 @@
       "published": "2026-11-15T04:30:24+00:00",
       "url": "https://www.youtube.com/watch?v=5rZAM5VUF2k",
       "videoId": "5rZAM5VUF2k"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "🐱 My Orange Cat Ninimo | Happy Cat Songs | Pinkfong Official",
-      "published": "2026-11-14T23:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=BigjjP2FLSk",
-      "videoId": "BigjjP2FLSk"
     },
     {
       "channel": "Jad Learning World",
