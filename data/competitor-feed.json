@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:49:06.575Z",
+  "updated_at": "2026-12-16T23:49:55.682Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 26,
@@ -7,6 +7,34 @@
     "Playful Animals"
   ],
   "videos": [
+    {
+      "channel": "Pinkfong – Baby Shark",
+      "title": "Save Santa from The Thieves! Watch the full episode @Pinkfong #christmas #holiday #santaclaus",
+      "published": "2026-12-16T23:00:03+00:00",
+      "url": "https://www.youtube.com/watch?v=OsyiO-NQmAI",
+      "videoId": "OsyiO-NQmAI"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "We Live Inside a WHALE… and Every Night He Swallows the SMALLEST One 🐋😱",
+      "published": "2026-12-16T22:34:23+00:00",
+      "url": "https://www.youtube.com/watch?v=jL9Oz3ClKW0",
+      "videoId": "jL9Oz3ClKW0"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Superhero Transforms into Every Letter | ABC Song for Toddlers A to Z #abcsong #alphabetsong #abcs",
+      "published": "2026-12-16T22:00:36+00:00",
+      "url": "https://www.youtube.com/watch?v=NhZ4IlPF6VE",
+      "videoId": "NhZ4IlPF6VE"
+    },
+    {
+      "channel": "Jad Learning World",
+      "title": "صندوق الموسيقى السحري 🎵 | جاد والراكون في رقصة مضحكة!",
+      "published": "2026-12-16T18:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=dVcey8fxyY8",
+      "videoId": "dVcey8fxyY8"
+    },
     {
       "channel": "Super Simple Songs",
       "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
@@ -44,7 +72,7 @@
     },
     {
       "channel": "Kidz Toons",
-      "title": "1 2 3 4 Number Block Challenge for Toddlers! 🔢🌈 Fun Counting Song #numbersong #shorts",
+      "title": "What Happens When the Mystery Block Springs Out? ❓✨ #shorts",
       "published": "2026-12-16T13:00:27+00:00",
       "url": "https://www.youtube.com/watch?v=Yq7Lzh6GNtM",
       "videoId": "Yq7Lzh6GNtM"
@@ -813,13 +841,6 @@
       "videoId": "xDdv5csk9U8"
     },
     {
-      "channel": "Bee TV",
-      "title": "Streetlights On 💡",
-      "published": "2026-12-11T17:35:17+00:00",
-      "url": "https://www.youtube.com/watch?v=SmvjuKXCrb4",
-      "videoId": "SmvjuKXCrb4"
-    },
-    {
       "channel": "Pinky Corner",
       "title": "ABC Song for Kids  #abcsong #alphabet #abcd #preschoollearning #kids #nurseryrhymes #shorts",
       "published": "2026-12-11T13:30:33+00:00",
@@ -1056,13 +1077,6 @@
       "published": "2026-12-09T13:30:05+00:00",
       "url": "https://www.youtube.com/watch?v=rkJFh3NYQZg",
       "videoId": "rkJFh3NYQZg"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "ABC Song for Toddlers | Typewriter Alphabet A to Z | Uppercase & Lowercase | learn A to Z Kids",
-      "published": "2026-12-09T13:15:27+00:00",
-      "url": "https://www.youtube.com/watch?v=fRkIH9lOX6A",
-      "videoId": "fRkIH9lOX6A"
     },
     {
       "channel": "Little Baby Bum",
@@ -1835,13 +1849,6 @@
       "videoId": "fIleleHwT8k"
     },
     {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "A Giant Mosquito?! 🦟 Watch the Full Episode @Pinkfong #hoipoipinkfong",
-      "published": "2026-11-29T23:00:04+00:00",
-      "url": "https://www.youtube.com/watch?v=6hdBeZCuYTk",
-      "videoId": "6hdBeZCuYTk"
-    },
-    {
       "channel": "BabyBus",
       "title": "Kids Learn to Make the Right Decisions | Good Habits | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-11-29T10:30:10+00:00",
@@ -2354,7 +2361,7 @@
     },
     {
       "channel": "Jad Learning World",
-      "title": "الرقص يمينًا ويسارًا مع الثعلوب 🦊 | أغاني أطفال | هيا نتحرك!",
+      "title": "هل تستطيع الرقص مثل الثعلوب؟ 🦊 تحدي الحركة للأطفال",
       "published": "2026-11-06T19:30:09+00:00",
       "url": "https://www.youtube.com/watch?v=O28e0jL98Zk",
       "videoId": "O28e0jL98Zk"
@@ -2484,13 +2491,6 @@
       "published": "2026-10-27T07:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=Qm83rIGIPRI",
       "videoId": "Qm83rIGIPRI"
-    },
-    {
-      "channel": "Jad Learning World",
-      "title": "روتين جاد اليومي | تعليم العادات اليومية للأطفال | من الصباح إلى النوم",
-      "published": "2026-10-26T19:30:35+00:00",
-      "url": "https://www.youtube.com/watch?v=PPOsR3OzCWU",
-      "videoId": "PPOsR3OzCWU"
     },
     {
       "channel": "KidsMegaHub",
