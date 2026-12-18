@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:52:38.706Z",
+  "updated_at": "2026-12-18T04:24:47.761Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 26,
@@ -7,6 +7,34 @@
     "Playful Animals"
   ],
   "videos": [
+    {
+      "channel": "Bee TV",
+      "title": "🌊😱 Last week, a tsunami came. And the water never left",
+      "published": "2026-12-18T01:06:08+00:00",
+      "url": "https://www.youtube.com/watch?v=ZMg2WJUwMGU",
+      "videoId": "ZMg2WJUwMGU"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Don't Get Hurt! Why Shoes Are Your Best Friend! 👟",
+      "published": "2026-12-18T00:33:54+00:00",
+      "url": "https://www.youtube.com/watch?v=Hj6hEqnidfU",
+      "videoId": "Hj6hEqnidfU"
+    },
+    {
+      "channel": "Pinkfong – Baby Shark",
+      "title": "[🎅 NEW] Achoo! Santa Caught a Cold! | Boo Boo Song | Pinkfong Official",
+      "published": "2026-12-17T23:00:00+00:00",
+      "url": "https://www.youtube.com/watch?v=3XYAhkVS1Bk",
+      "videoId": "3XYAhkVS1Bk"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Funny Monster Masks | Capital Letters ABC Song for Toddlers A to Z #abcsong #learnabc #abcs #abcd",
+      "published": "2026-12-17T22:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=0VKLROkSmM8",
+      "videoId": "0VKLROkSmM8"
+    },
     {
       "channel": "The Smile Brothers",
       "title": "Fruits popsicles| healthy fruits songs for children 🍎 🍌 🍉",
@@ -932,13 +960,6 @@
       "videoId": "bpDKDfhCHJQ"
     },
     {
-      "channel": "Bee TV",
-      "title": "Tooth Fairy 🦷",
-      "published": "2026-12-12T02:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=4WzcYMLZsi8",
-      "videoId": "4WzcYMLZsi8"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Scuba Diver ABC Song Shorts | Capital Letters A to Z for Toddlers #abcsong #alphabetsong #abcs #abcd",
       "published": "2026-12-11T22:15:01+00:00",
@@ -1051,13 +1072,6 @@
       "videoId": "X-95mg4mKfA"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "Why Should Kids Wear Shoes Outside? 👟 | Healthy Habits for Kids",
-      "published": "2026-12-11T03:36:31+00:00",
-      "url": "https://www.youtube.com/watch?v=S5sR20kYgeg",
-      "videoId": "S5sR20kYgeg"
-    },
-    {
       "channel": "Pinkfong – Baby Shark",
       "title": "[🎅 NEW] Santa's Sleigh is Falling Down | Christmas Songs for Kids | Pinkfong Official",
       "published": "2026-12-10T23:00:00+00:00",
@@ -1077,13 +1091,6 @@
       "published": "2026-12-10T14:37:30+00:00",
       "url": "https://www.youtube.com/watch?v=i2P3_UHcGDQ",
       "videoId": "i2P3_UHcGDQ"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "ABC Song for Toddlers | A to Z Shopping Alphabet | Uppercase & Lowercase Letters | Easy Learning",
-      "published": "2026-12-10T13:15:38+00:00",
-      "url": "https://www.youtube.com/watch?v=OqWli_tAFmk",
-      "videoId": "OqWli_tAFmk"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1805,13 +1812,6 @@
       "published": "2026-12-02T00:15:18+00:00",
       "url": "https://www.youtube.com/watch?v=tbngHPpOT18",
       "videoId": "tbngHPpOT18"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "[Best of the Best] Pinkfong & Ninimo Kids Songs | Mysterious Machine & More! | Pinkfong Official",
-      "published": "2026-12-01T23:00:21+00:00",
-      "url": "https://www.youtube.com/watch?v=60c6giYsFPA",
-      "videoId": "60c6giYsFPA"
     },
     {
       "channel": "Lily's World",
