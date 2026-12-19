@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:41:17.351Z",
+  "updated_at": "2026-12-19T04:19:09.290Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 26,
@@ -8,11 +8,25 @@
   ],
   "videos": [
     {
-      "channel": "Bubble Toon TV",
-      "title": "Bubble Toon Tv - Nursery Rhymes, Songs & Learning  is live!",
-      "published": "2026-12-18T20:11:43+00:00",
-      "url": "https://www.youtube.com/watch?v=voO5t37F6ZY",
-      "videoId": "voO5t37F6ZY"
+      "channel": "Bunny ABC Kids",
+      "title": "Don't Step on This at the Beach! 😱🏖️ #KidsLearning #SafetyFirst",
+      "published": "2026-12-19T01:21:35+00:00",
+      "url": "https://www.youtube.com/watch?v=aOUxnII3gEQ",
+      "videoId": "aOUxnII3gEQ"
+    },
+    {
+      "channel": "The Smile Brothers",
+      "title": "ABCD Alphabet Song  | learn letters A to Z | Let's Learn ABCD Together.",
+      "published": "2026-12-18T23:59:57+00:00",
+      "url": "https://www.youtube.com/watch?v=UVCQmIPDAYE",
+      "videoId": "UVCQmIPDAYE"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Grab the Letters! Claw Machine Alphabet | Capital & Small Letters ABC Song #abcsong #learnabc #abcs",
+      "published": "2026-12-18T22:00:10+00:00",
+      "url": "https://www.youtube.com/watch?v=Kt09iur5Uaw",
+      "videoId": "Kt09iur5Uaw"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1044,13 +1058,6 @@
       "videoId": "_m01UyTf4qM"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "Don't Run and Play in the Rain! 🌧️ #shorts",
-      "published": "2026-12-12T12:22:55+00:00",
-      "url": "https://www.youtube.com/watch?v=1XaVjrdQE_Q",
-      "videoId": "1XaVjrdQE_Q"
-    },
-    {
       "channel": "Kidz Toons",
       "title": "What Happens When You Bounce on Letter A? 🔤✨ #shorts #abcsong",
       "published": "2026-12-12T12:00:36+00:00",
@@ -1126,13 +1133,6 @@
       "published": "2026-12-11T13:20:43+00:00",
       "url": "https://www.youtube.com/watch?v=97kN0Le8aEU",
       "videoId": "97kN0Le8aEU"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "Learn ABCs | Scuba Diver Uppercase & Lowercase Alphabet Song A-Z for Toddlers & Kids",
-      "published": "2026-12-11T13:15:22+00:00",
-      "url": "https://www.youtube.com/watch?v=2MW877f2UyI",
-      "videoId": "2MW877f2UyI"
     },
     {
       "channel": "Cocomelon – Nursery Rhymes",
@@ -1674,13 +1674,6 @@
       "videoId": "DgnX_JgReCs"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Open Heart Surgery  explained step-by-Step Surgical Procedure.",
-      "published": "2026-12-04T21:46:54+00:00",
-      "url": "https://www.youtube.com/watch?v=3YfogTENPOM",
-      "videoId": "3YfogTENPOM"
-    },
-    {
       "channel": "Lily's World",
       "title": "Never Eat Snow Off the Ground! ❄️🦠 #shorts  #kidsshorts",
       "published": "2026-12-04T18:41:56+00:00",
@@ -2057,6 +2050,13 @@
       "published": "2026-11-24T16:28:52+00:00",
       "url": "https://www.youtube.com/watch?v=WgTKX1IQ20Q",
       "videoId": "WgTKX1IQ20Q"
+    },
+    {
+      "channel": "Bubble Toon TV",
+      "title": "Sharing is Caring! 🧸 How to Play With Friends | Nursery Rhymes",
+      "published": "2026-11-24T13:45:24+00:00",
+      "url": "https://www.youtube.com/watch?v=h2KmX5tyb44",
+      "videoId": "h2KmX5tyb44"
     },
     {
       "channel": "Chloe and Koko TV",
