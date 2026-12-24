@@ -1,18 +1,32 @@
 {
-  "updated_at": "2026-12-23T22:39:32.889Z",
+  "updated_at": "2026-12-24T05:16:41.217Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
-  "channels_ok": 26,
+  "channels_ok": 12,
   "channels_failed": [
-    "Playful Animals"
+    "Numberblocks",
+    "Pinkfong – Baby Shark",
+    "ChuChu TV",
+    "Bee TV",
+    "Chloe and Koko TV",
+    "Playful Animals",
+    "Bunny ABC Kids",
+    "Lily's World",
+    "Bubble Toon TV",
+    "ZOOZIVA TV",
+    "Kiddies Kito World",
+    "Indra Bikin Rusuh",
+    "The Smile Brothers",
+    "Pip the Kiwi",
+    "Pinky Corner"
   ],
   "videos": [
     {
-      "channel": "Bee TV",
-      "title": "I'm the ONLY HUMAN in a Town of ROBOTS… and My Stomach Growls 🤖",
-      "published": "2026-12-23T22:27:25+00:00",
-      "url": "https://www.youtube.com/watch?v=pkZ0f-SBdRI",
-      "videoId": "pkZ0f-SBdRI"
+      "channel": "Bumble Bloom Kids",
+      "title": "SILLY RESTAURANT!  Funny Food Song for Kids | Milo, Lily & Noah | Preschool Rhymes",
+      "published": "2026-12-24T00:37:12+00:00",
+      "url": "https://www.youtube.com/watch?v=53lv3CN1-EI",
+      "videoId": "53lv3CN1-EI"
     },
     {
       "channel": "ABC Luma",
@@ -22,67 +36,11 @@
       "videoId": "0Udk9heIdF0"
     },
     {
-      "channel": "Bee TV",
-      "title": "I Simulated 1,000 Early Birds vs 1,000 Night Owls for 1,000 Years",
-      "published": "2026-12-23T19:04:09+00:00",
-      "url": "https://www.youtube.com/watch?v=v2ESVh65YqI",
-      "videoId": "v2ESVh65YqI"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Invisible Germs on Chicken Feathers! | Wash Your Hands After Touching Animals",
-      "published": "2026-12-23T17:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=H1A9xZP4qvQ",
-      "videoId": "H1A9xZP4qvQ"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song A to Z | Colorful Alphabet Letters for Kids #shorts  #preschoollearning #kids #pinkycorner",
-      "published": "2026-12-23T16:04:49+00:00",
-      "url": "https://www.youtube.com/watch?v=MsydDaEyiYE",
-      "videoId": "MsydDaEyiYE"
-    },
-    {
       "channel": "Super Simple Songs",
       "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
       "published": "2026-12-23T16:02:50+00:00",
       "url": "https://www.youtube.com/watch?v=mKcnytTHacc",
       "videoId": "mKcnytTHacc"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song A to Z | 3 Colorful Alphabet Styles | Learn ABC Letters for Kids",
-      "published": "2026-12-23T15:46:23+00:00",
-      "url": "https://www.youtube.com/watch?v=Lg0Ncr-mkm4",
-      "videoId": "Lg0Ncr-mkm4"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Baby shark Dance and more",
-      "published": "2026-12-23T15:32:52+00:00",
-      "url": "https://www.youtube.com/watch?v=jIwqJaBaF0w",
-      "videoId": "jIwqJaBaF0w"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "I'm the ONLY ONE With a SHADOW… and Nobody Knows 👤",
-      "published": "2026-12-23T14:45:24+00:00",
-      "url": "https://www.youtube.com/watch?v=bzRXksaDQlo",
-      "videoId": "bzRXksaDQlo"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "👀 Don't Rub Your Eyes with Dirty Hands! Invisible Germs | Healthy Habits for Kids",
-      "published": "2026-12-23T14:18:04+00:00",
-      "url": "https://www.youtube.com/watch?v=-XcjLk0HKPg",
-      "videoId": "-XcjLk0HKPg"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Kito and Friends' Magical Snowy Christmas Adventure 🎄❄️ | Best Christmas Stories for Children",
-      "published": "2026-12-23T14:00:06+00:00",
-      "url": "https://www.youtube.com/watch?v=xjk5-gjh8CU",
-      "videoId": "xjk5-gjh8CU"
     },
     {
       "channel": "NVN KIDS TV",
@@ -100,7 +58,7 @@
     },
     {
       "channel": "Kidz Toons",
-      "title": "Is this the wrong letter? 🧐 #shorts #kids #learning",
+      "title": "Can You Spot the Wrong Letter on the ABC Board? 🔤👀 #shorts",
       "published": "2026-12-23T13:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=PXDQ-GJoJpc",
       "videoId": "PXDQ-GJoJpc"
@@ -113,39 +71,11 @@
       "videoId": "V8c0Z597l9w"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Polwan Maya Kaget Lihat Pelat Motor Indra! Ternyata Ada Maksudnya 🤣 #shorts",
-      "published": "2026-12-23T13:00:05+00:00",
-      "url": "https://www.youtube.com/watch?v=39tsAV1UcXY",
-      "videoId": "39tsAV1UcXY"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "The Wheels on the Bus | Sing Along Nursery Rhymes for Kids!",
-      "published": "2026-12-23T12:59:21+00:00",
-      "url": "https://www.youtube.com/watch?v=zUKRYGQIC2o",
-      "videoId": "zUKRYGQIC2o"
-    },
-    {
       "channel": "Kidz Toons",
       "title": "Learn Numbers 1 to 100! The Best Counting Video for Kids l Kidz Toons",
       "published": "2026-12-23T11:30:32+00:00",
       "url": "https://www.youtube.com/watch?v=1MsL5Yl9JvQ",
       "videoId": "1MsL5Yl9JvQ"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Christmas Excitement! Count 1 to 12 | Numberblocks #shorts",
-      "published": "2026-12-23T11:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=2bvHQPNC8PE",
-      "videoId": "2bvHQPNC8PE"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Tuntut Polwan Maya, Komandan Langsung Panik! Ternyata Gara Gara Senyum 🤣 #shorts",
-      "published": "2026-12-23T10:30:12+00:00",
-      "url": "https://www.youtube.com/watch?v=KnpxHdg0a-o",
-      "videoId": "KnpxHdg0a-o"
     },
     {
       "channel": "Cocomelon – Nursery Rhymes",
@@ -155,67 +85,11 @@
       "videoId": "wPiBEgkYP08"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Itsy Bitsy Christmas Tree - Part 2 #Shorts #babysongs #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-23T07:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=nAQmQEjYSH8",
-      "videoId": "nAQmQEjYSH8"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Bikin SIM K, Komandan Malah Kasih Restu! 🤣 #shorts",
-      "published": "2026-12-23T04:30:22+00:00",
-      "url": "https://www.youtube.com/watch?v=kpsT9hYH-rc",
-      "videoId": "kpsT9hYH-rc"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "If Somebody Says PLEASE You Have to Say YES… Say NO and You NOD FOREVER 😵",
-      "published": "2026-12-23T00:28:31+00:00",
-      "url": "https://www.youtube.com/watch?v=CJNL9HJ355I",
-      "videoId": "CJNL9HJ355I"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "When the SIREN Screams Your Name, NEVER Answer 🚨",
-      "published": "2026-12-22T23:24:24+00:00",
-      "url": "https://www.youtube.com/watch?v=IJc8ROpmaCk",
-      "videoId": "IJc8ROpmaCk"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Save Santa Claus from the Thieves! | Christmas Carols Compilation | Pinkfong Official",
-      "published": "2026-12-22T23:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=Ij8vQI-nuFg",
-      "videoId": "Ij8vQI-nuFg"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Colorful Telephone Alphabet,Uppercase & Lowercase ABC Song A-Z for Toddlers #abcsong #learnabc #abcs",
       "published": "2026-12-22T22:00:19+00:00",
       "url": "https://www.youtube.com/watch?v=0uBFkVgRwDk",
       "videoId": "0uBFkVgRwDk"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "EVERYBODY Must Be in Bed by 8 PM… Or the NIGHT NANNY Comes 🛏️",
-      "published": "2026-12-22T21:30:55+00:00",
-      "url": "https://www.youtube.com/watch?v=P5I1n_tlhW8",
-      "videoId": "P5I1n_tlhW8"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "👀 Don't Rub Your Eyes with Dirty Hands! | Eye Safety for Kids",
-      "published": "2026-12-22T16:53:26+00:00",
-      "url": "https://www.youtube.com/watch?v=-bsBaOCjT9w",
-      "videoId": "-bsBaOCjT9w"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "In This Town, You Can Only Own 10 THINGS… Own 11 and HE Takes Your Favorite 🔟",
-      "published": "2026-12-22T16:48:10+00:00",
-      "url": "https://www.youtube.com/watch?v=erGIztxCTjg",
-      "videoId": "erGIztxCTjg"
     },
     {
       "channel": "ABC Luma",
@@ -246,62 +120,6 @@
       "videoId": "AaDHQ5btRjE"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Counting 1 to 5 with Strawberries & Cookies! 🍓🍪 Number Song | Bestie & Friends by ChuChu TV",
-      "published": "2026-12-22T12:41:37+00:00",
-      "url": "https://www.youtube.com/watch?v=5KypjrobRE0",
-      "videoId": "5KypjrobRE0"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Minta Restu Bawa Martabak, Komandan Langsung Lupa Aturan! 😂 #shorts",
-      "published": "2026-12-22T12:30:13+00:00",
-      "url": "https://www.youtube.com/watch?v=YONQbrEQh2s",
-      "videoId": "YONQbrEQh2s"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Two More Sleeps Till Christmas (Music Video) | ✨ The Santa Contest ✨ In Cinemas Dec 4 🎬",
-      "published": "2026-12-22T12:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=XilpQZyjZVA",
-      "videoId": "XilpQZyjZVA"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "Amazing ABC Song | Two Different Alphabet Characters | Fun ABC Learning for Kids",
-      "published": "2026-12-22T12:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=iK-m4hDoAK4",
-      "videoId": "iK-m4hDoAK4"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "Why Didn't the Wolf Just EAT Little Red Riding Hood in the Woods? 🐺🔴",
-      "published": "2026-12-22T11:56:06+00:00",
-      "url": "https://www.youtube.com/watch?v=Cra-EMDDlMQ",
-      "videoId": "Cra-EMDDlMQ"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Christmas Song!🎅Back to School - Counting Fun🎄 | Numberblocks #shorts",
-      "published": "2026-12-22T11:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=PL3kz6CvJAA",
-      "videoId": "PL3kz6CvJAA"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "What's My Number? | Numberblocks COURSE - Level 2, Orange (S5 E4)",
-      "published": "2026-12-22T11:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=NSfCEC5LQm8",
-      "videoId": "NSfCEC5LQm8"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Terjebak di Sel Bersama Polwan Maya, Malah Gombal Terus! 🤣 #shorts",
-      "published": "2026-12-22T10:30:20+00:00",
-      "url": "https://www.youtube.com/watch?v=dSVI6NvmhLI",
-      "videoId": "dSVI6NvmhLI"
-    },
-    {
       "channel": "BabyBus",
       "title": "Learn to Make the Right Decisions | Good Habits Song | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-12-22T10:30:13+00:00",
@@ -330,55 +148,6 @@
       "videoId": "NEjBp2GgdE0"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "Why should you wash your hands before eating? Should you also wash fruit? #shorts",
-      "published": "2026-12-22T06:15:15+00:00",
-      "url": "https://www.youtube.com/watch?v=szZbqT5EC5M",
-      "videoId": "szZbqT5EC5M"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song with Shapes | Learn A to Z Alphabet | Fun Alphabet Song for Kids",
-      "published": "2026-12-22T06:04:07+00:00",
-      "url": "https://www.youtube.com/watch?v=gqICxhrgoNs",
-      "videoId": "gqICxhrgoNs"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Berani banget! Indra godain polisi pas lagi tugas! 🚔 #shorts #kocak",
-      "published": "2026-12-22T04:30:36+00:00",
-      "url": "https://www.youtube.com/watch?v=rrauRW3xybc",
-      "videoId": "rrauRW3xybc"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "❤️ I love you, Mom! | Mom is the most amazing person to me #shorts",
-      "published": "2026-12-22T03:53:08+00:00",
-      "url": "https://www.youtube.com/watch?v=4xPNzJNyGyg",
-      "videoId": "4xPNzJNyGyg"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "🐔 Feed the Chickens, Then Wash Your Hands! | Healthy Habits for Kids#shorts",
-      "published": "2026-12-22T01:51:23+00:00",
-      "url": "https://www.youtube.com/watch?v=8DBpnsN9u08",
-      "videoId": "8DBpnsN9u08"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "🧼 When Should Kids Wash Their Hands? | Learn Healthy Habits | ABC Smart Kids #shorts",
-      "published": "2026-12-22T01:50:25+00:00",
-      "url": "https://www.youtube.com/watch?v=0eb-wujoVIE",
-      "videoId": "0eb-wujoVIE"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "Why Didn't the Glass Slipper Vanish at Midnight? 👠🕛 The Girl Before Cinderella",
-      "published": "2026-12-21T23:13:17+00:00",
-      "url": "https://www.youtube.com/watch?v=207UxY98G28",
-      "videoId": "207UxY98G28"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Learn A to Z | Origami Paper Alphabet, Capital & Small Letters ABC Song #abcsong #alphabetsong #abcs",
       "published": "2026-12-21T22:00:22+00:00",
@@ -391,20 +160,6 @@
       "published": "2026-12-21T20:00:01+00:00",
       "url": "https://www.youtube.com/watch?v=n7cLBX3f79Q",
       "videoId": "n7cLBX3f79Q"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Let’s Build a Snowman | Numberblocks #shorts #kids",
-      "published": "2026-12-21T18:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=dPzg71xBvag",
-      "videoId": "dPzg71xBvag"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "We Only Get 2 HOURS of Power… So We Pulled the Plug 🔌😏",
-      "published": "2026-12-21T16:08:19+00:00",
-      "url": "https://www.youtube.com/watch?v=zO9UCKsCRWU",
-      "videoId": "zO9UCKsCRWU"
     },
     {
       "channel": "ABC Luma",
@@ -428,46 +183,11 @@
       "videoId": "992e5dABdxk"
     },
     {
-      "channel": "Bubble Toon TV",
-      "title": "Can You Spot the Colors? 🌈 Rainbow Train Adventure for Kids",
-      "published": "2026-12-21T12:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=9nac7ChJkiw",
-      "videoId": "9nac7ChJkiw"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Nyamar Jadi Tukang Bakso, Malah Disuruh Traktir Satu Polsek! 🤣🍜 #shorts",
-      "published": "2026-12-21T12:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=FxmiM6uDagA",
-      "videoId": "FxmiM6uDagA"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Band Together for Christmas | Numberblocks #shorts",
-      "published": "2026-12-21T11:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=Tg1pqY2sFZs",
-      "videoId": "Tg1pqY2sFZs"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "🤢 Why Does BOBO Have a Stomachache? | Healthy Habits for Kids #shorts",
-      "published": "2026-12-21T09:57:24+00:00",
-      "url": "https://www.youtube.com/watch?v=kWk93Sl0P-E",
-      "videoId": "kWk93Sl0P-E"
-    },
-    {
       "channel": "Little Baby Bum",
       "title": "Buster's ABC Vehicle Parade! 🚌✨ #short #LBB #nurseryrhymes",
       "published": "2026-12-21T08:45:36+00:00",
       "url": "https://www.youtube.com/watch?v=RqPagnYEJB8",
       "videoId": "RqPagnYEJB8"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song l Learn uppercase and lowercase letters of the alphabet song",
-      "published": "2026-12-21T08:41:27+00:00",
-      "url": "https://www.youtube.com/watch?v=GRNEZOooNp4",
-      "videoId": "GRNEZOooNp4"
     },
     {
       "channel": "BabyBus",
@@ -484,41 +204,6 @@
       "videoId": "JDn7CkWw3zc"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "🚲 Falls Off His Bicycle! | Bicycle Safety Rules for Kids | ABC Smart Kids#shorts",
-      "published": "2026-12-21T07:44:17+00:00",
-      "url": "https://www.youtube.com/watch?v=vL0SbmRYbtU",
-      "videoId": "vL0SbmRYbtU"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "Sounds of Joy #Shorts #babysongs #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-21T07:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=murtGW91e7g",
-      "videoId": "murtGW91e7g"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "🧼 Why Should Kids Wash Their Hands? | ABC Smart Kids #shorts",
-      "published": "2026-12-21T03:51:52+00:00",
-      "url": "https://www.youtube.com/watch?v=c95J4N7XTWs",
-      "videoId": "c95J4N7XTWs"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Why You Should Never Swim Alone 🚫🏊 #WaterSafety #KidsLearning #SafetyRules",
-      "published": "2026-12-21T02:52:17+00:00",
-      "url": "https://www.youtube.com/watch?v=CP7Gp6yr59o",
-      "videoId": "CP7Gp6yr59o"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "🛷 Santa's Sleigh is Falling Down! Watch the Full Version @Pinkfong #christmas #christmasmusic",
-      "published": "2026-12-20T23:00:25+00:00",
-      "url": "https://www.youtube.com/watch?v=MZHRshEd65s",
-      "videoId": "MZHRshEd65s"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "اليمين واليسار للأطفال 😂 | تعلّم مع جاد والراكون",
       "published": "2026-12-20T18:00:05+00:00",
@@ -526,39 +211,11 @@
       "videoId": "iyw765eaLCk"
     },
     {
-      "channel": "Bee TV",
-      "title": "When the Tide Covers Your LAST STEP, You Leave Town Forever 🌊",
-      "published": "2026-12-20T17:38:41+00:00",
-      "url": "https://www.youtube.com/watch?v=z1mKMN-Wd0M",
-      "videoId": "z1mKMN-Wd0M"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "The Christmas Song 🎄 Trim the Tree & Learn to Count | Chloe & Koko",
-      "published": "2026-12-20T17:33:28+00:00",
-      "url": "https://www.youtube.com/watch?v=h7ZDnoWMxzk",
-      "videoId": "h7ZDnoWMxzk"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "A–Z ABC Song for Kids | Colorful Uppercase & Lowercase Alphabet | Sing & Learn Letters",
-      "published": "2026-12-20T17:01:59+00:00",
-      "url": "https://www.youtube.com/watch?v=aSmXEVbZhMk",
-      "videoId": "aSmXEVbZhMk"
-    },
-    {
       "channel": "Bumble Bloom Kids",
       "title": "🚗 The Great Rainbow Coast Road Trip!  | Animal Friends Car Adventure | Kids Songs & 3D Animation",
       "published": "2026-12-20T17:00:05+00:00",
       "url": "https://www.youtube.com/watch?v=GbUBtYNHmsM",
       "videoId": "GbUBtYNHmsM"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "Every Drop That FALLS From the Sky Belongs to HIM 💧🎩",
-      "published": "2026-12-20T13:44:10+00:00",
-      "url": "https://www.youtube.com/watch?v=2YxRfEmV-eE",
-      "videoId": "2YxRfEmV-eE"
     },
     {
       "channel": "ABC Luma",
@@ -575,13 +232,6 @@
       "videoId": "xH6niulzqqQ"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Surat Tilang Berubah Jadi Jalan Menuju KUA! 🤣 #shorts",
-      "published": "2026-12-20T12:34:55+00:00",
-      "url": "https://www.youtube.com/watch?v=EHnAIO01btI",
-      "videoId": "EHnAIO01btI"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "మొసలిని మోసం చేసిన తెలివైన కోతి! 🐒🐊 | కోతి మరియు మొసలి కథ | Telugu Moral Stories #motivation #video",
       "published": "2026-12-20T12:25:08+00:00",
@@ -589,32 +239,11 @@
       "videoId": "pAPbjwvoYgU"
     },
     {
-      "channel": "Numberblocks",
-      "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
-      "published": "2026-12-20T11:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=wjJv_mWhGAk",
-      "videoId": "wjJv_mWhGAk"
-    },
-    {
       "channel": "BabyBus",
       "title": "Catch The Bad Guy! (Learn Shapes) | Police Chase | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-12-20T10:30:31+00:00",
       "url": "https://www.youtube.com/watch?v=x-iK2JrTvZc",
       "videoId": "x-iK2JrTvZc"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Minta Restu Komandan Sampai Bawa Warga Sekampung! #shorts",
-      "published": "2026-12-20T10:30:12+00:00",
-      "url": "https://www.youtube.com/watch?v=NBlsSq1qm-M",
-      "videoId": "NBlsSq1qm-M"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "How to Keep Your Tummy Healthy | ABC Smart Kids #shorts",
-      "published": "2026-12-20T08:58:04+00:00",
-      "url": "https://www.youtube.com/watch?v=mWCWz9XKf5M",
-      "videoId": "mWCWz9XKf5M"
     },
     {
       "channel": "Little Baby Bum",
@@ -631,74 +260,11 @@
       "videoId": "eP34ly9uu6k"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Sidang Tilang Indra Berubah Jadi Sidang Lamaran Polwan Maya! #shorts",
-      "published": "2026-12-20T07:30:27+00:00",
-      "url": "https://www.youtube.com/watch?v=zBnfvhxzzaU",
-      "videoId": "zBnfvhxzzaU"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Why do children get toothaches? | Do you want a toothache? #shorts",
-      "published": "2026-12-20T06:21:39+00:00",
-      "url": "https://www.youtube.com/watch?v=Son8_kaT4_w",
-      "videoId": "Son8_kaT4_w"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Boo Boo Song Band-Aid | Kids Funny Songs soccer ⚽️ game",
-      "published": "2026-12-20T05:38:59+00:00",
-      "url": "https://www.youtube.com/watch?v=XGVIcjYxGcc",
-      "videoId": "XGVIcjYxGcc"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Nyamar Jadi Kurir, Antar Undangan Nikah ke Polwan Maya! 🤣💍 #shorts",
-      "published": "2026-12-20T04:30:05+00:00",
-      "url": "https://www.youtube.com/watch?v=EiXvBgwOYUk",
-      "videoId": "EiXvBgwOYUk"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "WOW! Look at the Giant Elephant! 🐘 | Have you ever seen one? Animal Safety Rules for Kids",
-      "published": "2026-12-20T02:47:08+00:00",
-      "url": "https://www.youtube.com/watch?v=_1s-5yPRtpk",
-      "videoId": "_1s-5yPRtpk"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "He Put My Little Sister in a Hamster Wheel, So I Read His Law AGAIN 🐹🎄",
-      "published": "2026-12-19T23:46:04+00:00",
-      "url": "https://www.youtube.com/watch?v=m6bvWwiYIV4",
-      "videoId": "m6bvWwiYIV4"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "[Best of 2026] Pinkfong's New Christmas Hits | Celebrate Christmas with Kids | Pinkfong Official",
-      "published": "2026-12-19T23:00:26+00:00",
-      "url": "https://www.youtube.com/watch?v=Mm_NJ80dIt0",
-      "videoId": "Mm_NJ80dIt0"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Roller Coaster ABC Song for Kids | Capital Letters A to Z for Toddlers #abcsong #learnabc #abcs #abc",
       "published": "2026-12-19T22:00:12+00:00",
       "url": "https://www.youtube.com/watch?v=qiOaLy1xPAA",
       "videoId": "qiOaLy1xPAA"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Wow! Look at that huge hippopotamus! 🦛 Have you ever seen one?",
-      "published": "2026-12-19T21:29:51+00:00",
-      "url": "https://www.youtube.com/watch?v=RPpjUKKe_m0",
-      "videoId": "RPpjUKKe_m0"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song A to Z | Uppercase and Lowercase Letters | Colorful Alphabet Characters for Kids",
-      "published": "2026-12-19T18:12:40+00:00",
-      "url": "https://www.youtube.com/watch?v=CZ48aHgmGWI",
-      "videoId": "CZ48aHgmGWI"
     },
     {
       "channel": "Jad Learning World",
@@ -708,25 +274,11 @@
       "videoId": "qButGRDM7vE"
     },
     {
-      "channel": "Bee TV",
-      "title": "If You LOOK UP, You Turn to STONE 🌑🗿",
-      "published": "2026-12-19T14:00:51+00:00",
-      "url": "https://www.youtube.com/watch?v=1auwuSIh3Oo",
-      "videoId": "1auwuSIh3Oo"
-    },
-    {
       "channel": "ABC Luma",
       "title": "ABC Song for Toddlers | A to Z Roller Coaster Alphabet | Uppercase & Lowercase Letters | Learn ABCs",
       "published": "2026-12-19T13:18:49+00:00",
       "url": "https://www.youtube.com/watch?v=NhWsHL6DVpE",
       "videoId": "NhWsHL6DVpE"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Indra Antar Makan Siang Pakai Helikopter Demi Polwan Maya, Ternyata KW! 🤣🚁 #shorts",
-      "published": "2026-12-19T13:00:13+00:00",
-      "url": "https://www.youtube.com/watch?v=3sSfQgfknxE",
-      "videoId": "3sSfQgfknxE"
     },
     {
       "channel": "Little Baby Bum",
@@ -743,13 +295,6 @@
       "videoId": "VsfFRqFzlRU"
     },
     {
-      "channel": "Bee TV",
-      "title": "We Live on the MOON… and 1 Minute of SUNLIGHT Turns You to STONE 🌑",
-      "published": "2026-12-19T11:47:48+00:00",
-      "url": "https://www.youtube.com/watch?v=nvmHOmJZ1Hk",
-      "videoId": "nvmHOmJZ1Hk"
-    },
-    {
       "channel": "Kidz Toons",
       "title": "Can You Count to 100? 🎉 Dancing Numbers 16 to 100 Song for Toddlers & Preschoolers | Kidz Toons",
       "published": "2026-12-19T11:15:04+00:00",
@@ -757,32 +302,11 @@
       "videoId": "pNwQp-Bv62s"
     },
     {
-      "channel": "Numberblocks",
-      "title": "How Many Sleeps 'til Christmas - Full Song | Learn to Count for Kids | Numberblocks",
-      "published": "2026-12-19T11:00:11+00:00",
-      "url": "https://www.youtube.com/watch?v=UCNkdmv_Jbo",
-      "videoId": "UCNkdmv_Jbo"
-    },
-    {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Salah Arah di Jalan, Indra Malah Dapat Jalan ke Pelaminan! #shorts",
-      "published": "2026-12-19T10:30:28+00:00",
-      "url": "https://www.youtube.com/watch?v=y6EZp5jh0kI",
-      "videoId": "y6EZp5jh0kI"
-    },
-    {
       "channel": "Cocomelon – Nursery Rhymes",
       "title": "Heads Shoulders Knees and Toes | Sidewalk Chalk Outline Game | CoComelon Nursery Rhymes & Kids Songs",
       "published": "2026-12-19T08:00:29+00:00",
       "url": "https://www.youtube.com/watch?v=fUvXqs9DhLM",
       "videoId": "fUvXqs9DhLM"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "Jingle Bells - Spirit of Love #Shorts #babysongs #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-19T07:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=BNAxNUaX-Gw",
-      "videoId": "BNAxNUaX-Gw"
     },
     {
       "channel": "Little Baby Bum",
@@ -799,20 +323,6 @@
       "videoId": "g8bTCCcdXh0"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "STNK Diminta, Indra Malah Kasih Sertifikat Rumah Atas Nama Maya! 🤣 #shorts",
-      "published": "2026-12-19T04:30:03+00:00",
-      "url": "https://www.youtube.com/watch?v=ZBGge6RIhvU",
-      "videoId": "ZBGge6RIhvU"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "ABCD Alphabet Song  | learn letters A to Z | Let's Learn ABCD Together.",
-      "published": "2026-12-18T23:59:57+00:00",
-      "url": "https://www.youtube.com/watch?v=UVCQmIPDAYE",
-      "videoId": "UVCQmIPDAYE"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Grab the Letters! Claw Machine Alphabet | Capital & Small Letters ABC Song #abcsong #learnabc #abcs",
       "published": "2026-12-18T22:00:10+00:00",
@@ -827,32 +337,11 @@
       "videoId": "s3XPpMQ_ZWU"
     },
     {
-      "channel": "Numberblocks",
-      "title": "Play the Blocks Universe Advent Calendar Game | Numberblocks World App | Christmas Counting for Kids",
-      "published": "2026-12-18T18:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=uS88qlA8Ai4",
-      "videoId": "uS88qlA8Ai4"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "السحابة تلاحق الراكون! ☁️ | مغامرة جاد المضحكة",
       "published": "2026-12-18T18:00:16+00:00",
       "url": "https://www.youtube.com/watch?v=bwVy538DK7c",
       "videoId": "bwVy538DK7c"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "ABC Song A to Z l Learn uppercase and lowercase letters of the alphabet song",
-      "published": "2026-12-18T16:49:38+00:00",
-      "url": "https://www.youtube.com/watch?v=vo14866EOEo",
-      "videoId": "vo14866EOEo"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Play the Fun Advent Calendar Game! | Numberblocks World App Teaser | Christmas Counting for Kids",
-      "published": "2026-12-18T16:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=-80aVf7fEfE",
-      "videoId": "-80aVf7fEfE"
     },
     {
       "channel": "ABC Luma",
@@ -876,39 +365,11 @@
       "videoId": "6agAhREZwJc"
     },
     {
-      "channel": "Indra Bikin Rusuh",
-      "title": "Kena Tilang ETLE, Indra Malah Datang Melamar Polwan Maya! 🤣💍 #shorts",
-      "published": "2026-12-18T13:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=x6RZ7zemDTQ",
-      "videoId": "x6RZ7zemDTQ"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "What Shape Is This? 🟦 Find the Square! #shapes #kidslearning #shorts",
-      "published": "2026-12-18T12:58:23+00:00",
-      "url": "https://www.youtube.com/watch?v=AZrUQGbP2uE",
-      "videoId": "AZrUQGbP2uE"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "😱 గాడిద చేసిన మోసానికి వ్యాపారి ఇచ్చిన షాక్! 🐴😂 | Telugu Moral Stories for Kids #motivation #video",
       "published": "2026-12-18T12:22:46+00:00",
       "url": "https://www.youtube.com/watch?v=WR5q-rxLdOA",
       "videoId": "WR5q-rxLdOA"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "The Polar Animals Song 🐧 Learn Counting with Penguins, Seals & Belugas | Chloe & Koko",
-      "published": "2026-12-18T12:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=gPIKg0scKkA",
-      "videoId": "gPIKg0scKkA"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "The Snowy Adventures of Numberblock 4  | Learn to Count for Kids | Number Cartoon | Numberblocks",
-      "published": "2026-12-18T11:00:09+00:00",
-      "url": "https://www.youtube.com/watch?v=yDoCg_creF8",
-      "videoId": "yDoCg_creF8"
     },
     {
       "channel": "BabyBus",
@@ -925,46 +386,11 @@
       "videoId": "ZJojru0oolQ"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Happy Birthday + New Year Celebration & Party Songs for Kids | 19 Min | ChuChu TV",
-      "published": "2026-12-18T07:00:03+00:00",
-      "url": "https://www.youtube.com/watch?v=SN2ZJC-1tiI",
-      "videoId": "SN2ZJC-1tiI"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "Colorful ABC Song for Kids | Cute Alphabet Characters A to Z | Fun Letter Learning",
-      "published": "2026-12-18T07:00:01+00:00",
-      "url": "https://www.youtube.com/watch?v=DStKEi_6vC0",
-      "videoId": "DStKEi_6vC0"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Dinosaurs math adventure song | Learn to count Nursery Rhymes",
-      "published": "2026-12-18T05:47:14+00:00",
-      "url": "https://www.youtube.com/watch?v=sS9X0-VLGDM",
-      "videoId": "sS9X0-VLGDM"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "[🎅 NEW] Achoo! Santa Caught a Cold! | Boo Boo Song | Pinkfong Official",
-      "published": "2026-12-17T23:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=3XYAhkVS1Bk",
-      "videoId": "3XYAhkVS1Bk"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Funny Monster Masks | Capital Letters ABC Song for Toddlers A to Z #abcsong #learnabc #abcs #abcd",
       "published": "2026-12-17T22:00:34+00:00",
       "url": "https://www.youtube.com/watch?v=0VKLROkSmM8",
       "videoId": "0VKLROkSmM8"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Fruits popsicles| healthy fruits songs for children 🍎 🍌 🍉",
-      "published": "2026-12-17T20:35:19+00:00",
-      "url": "https://www.youtube.com/watch?v=U4hb53BP4EY",
-      "videoId": "U4hb53BP4EY"
     },
     {
       "channel": "Jad Learning World",
@@ -1009,25 +435,11 @@
       "videoId": "YtneRQFGHdY"
     },
     {
-      "channel": "Numberblocks",
-      "title": "Christmas Counting Songs for Kids | Learn to Count Compilation | Number Cartoon | Numberblocks",
-      "published": "2026-12-17T11:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=o7woavNWOEI",
-      "videoId": "o7woavNWOEI"
-    },
-    {
       "channel": "BabyBus",
       "title": "Ten in the Mud Song | Learn Numbers | Ten in the Bed | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-12-17T10:30:02+00:00",
       "url": "https://www.youtube.com/watch?v=ikUE4Pv6Gy8",
       "videoId": "ikUE4Pv6Gy8"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "Amazing ABC Song for Kids | Two Alphabet Character Worlds | Learn A to Z",
-      "published": "2026-12-17T08:56:49+00:00",
-      "url": "https://www.youtube.com/watch?v=lPgzzn6gBA0",
-      "videoId": "lPgzzn6gBA0"
     },
     {
       "channel": "Little Baby Bum",
@@ -1044,27 +456,6 @@
       "videoId": "ImUinEHzrPc"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "ChuChu Toy Train Christmas ABC Song - Part 6 #Shorts #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-17T07:00:35+00:00",
-      "url": "https://www.youtube.com/watch?v=68Yex6mrTJ0",
-      "videoId": "68Yex6mrTJ0"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Can they catch the pink donut? 🍩👀 #cartoon #animation #shorts",
-      "published": "2026-12-17T00:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=XHq4CVASjnY",
-      "videoId": "XHq4CVASjnY"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Save Santa from The Thieves! Watch the full episode @Pinkfong #christmas #holiday #santaclaus",
-      "published": "2026-12-16T23:00:03+00:00",
-      "url": "https://www.youtube.com/watch?v=OsyiO-NQmAI",
-      "videoId": "OsyiO-NQmAI"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Superhero Transforms into Every Letter | ABC Song for Toddlers A to Z #abcsong #alphabetsong #abcs",
       "published": "2026-12-16T22:00:36+00:00",
@@ -1077,13 +468,6 @@
       "published": "2026-12-16T18:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=dVcey8fxyY8",
       "videoId": "dVcey8fxyY8"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "SNOWY HOLIDAY SKI RACE   KITO'S ADVENTURE |  Nursery Rhymes & Kids Songs",
-      "published": "2026-12-16T14:00:21+00:00",
-      "url": "https://www.youtube.com/watch?v=RlT9JdH58eY",
-      "videoId": "RlT9JdH58eY"
     },
     {
       "channel": "ABC Luma",
@@ -1135,13 +519,6 @@
       "videoId": "CVOjUEs-U3M"
     },
     {
-      "channel": "Numberblocks",
-      "title": "High Five!  | Numberblocks #shorts",
-      "published": "2026-12-16T11:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=2XwZPoBNkyI",
-      "videoId": "2XwZPoBNkyI"
-    },
-    {
       "channel": "BabyBus",
       "title": "Wheels on the Rescue Bus | Learn Colors with Bus | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-12-16T10:30:23+00:00",
@@ -1149,46 +526,11 @@
       "videoId": "S7JBe6J_4JI"
     },
     {
-      "channel": "Pinky Corner",
-      "title": "Colorful ABC Song for Kids | Cute Alphabet Characters A to Z | Fun Letter Learning",
-      "published": "2026-12-16T09:05:20+00:00",
-      "url": "https://www.youtube.com/watch?v=wHFRMfMETHI",
-      "videoId": "wHFRMfMETHI"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "A–Z Alphabet Song | ABC Song for Kids | Fun ABC Learning with Cute Letters",
-      "published": "2026-12-16T08:06:09+00:00",
-      "url": "https://www.youtube.com/watch?v=YnqtGff4X8w",
-      "videoId": "YnqtGff4X8w"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Fix the Police Car for Christmas Gift Delivery 🎁 | Police Car Christmas Compilation | Pinkfong",
-      "published": "2026-12-15T23:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=Nk6YOd9eWUo",
-      "videoId": "Nk6YOd9eWUo"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "الراكون سرق سلة الحلوى! 🍬 | مطاردة جاد والأصدقاء المضحكة",
       "published": "2026-12-15T18:00:27+00:00",
       "url": "https://www.youtube.com/watch?v=3089qMjw-zI",
       "videoId": "3089qMjw-zI"
-    },
-    {
-      "channel": "Pinky Corner",
-      "title": "Amazing ABC Song for Kids | Learn Capital Letters A–Z",
-      "published": "2026-12-15T17:37:10+00:00",
-      "url": "https://www.youtube.com/watch?v=0o7bvTWlO14",
-      "videoId": "0o7bvTWlO14"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Don't let colds win: these fruits help! 🍊🤧 #immunesupport #healthyliving #shorts",
-      "published": "2026-12-15T16:10:58+00:00",
-      "url": "https://www.youtube.com/watch?v=ZyK72dv7RCE",
-      "videoId": "ZyK72dv7RCE"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1205,25 +547,11 @@
       "videoId": "VDb3vqleHqU"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "ABC Phonics Song | A is for Apple | Alphabet Song Nursery Rhymes",
-      "published": "2026-12-15T13:06:57+00:00",
-      "url": "https://www.youtube.com/watch?v=zbemWytHBlE",
-      "videoId": "zbemWytHBlE"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "నిజాయితీ గల కోతి 🐵❤️ పర్సు తిరిగి ఇచ్చిన బంటీ! |Telugu Moral Stories for Kids #shorts #motivation",
       "published": "2026-12-15T12:40:04+00:00",
       "url": "https://www.youtube.com/watch?v=Nzv6WnwRn90",
       "videoId": "Nzv6WnwRn90"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "Ten's Top Ten! | Numberblocks COURSE - Level 2, Orange (S5 E3)",
-      "published": "2026-12-15T11:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=iNNdgnAAePQ",
-      "videoId": "iNNdgnAAePQ"
     },
     {
       "channel": "BabyBus",
@@ -1233,32 +561,11 @@
       "videoId": "A6hIOWVdxYA"
     },
     {
-      "channel": "Pinky Corner",
-      "title": "ABC Song for Kids | Learn Uppercase Letters A–Z | Fun Alphabet Song with Music & Animations",
-      "published": "2026-12-15T08:38:59+00:00",
-      "url": "https://www.youtube.com/watch?v=cwwVPAEvkjw",
-      "videoId": "cwwVPAEvkjw"
-    },
-    {
       "channel": "Cocomelon – Nursery Rhymes",
       "title": "Baa Baa Black Sheep | Grandpa's Colorful Sheep Escape! | CoComelon Nursery Rhymes & Kids Songs",
       "published": "2026-12-15T08:00:27+00:00",
       "url": "https://www.youtube.com/watch?v=aFWYqSKyiK8",
       "videoId": "aFWYqSKyiK8"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "ChuChu Toy Train Christmas ABC Song - Part 5 #Shorts #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-15T07:00:13+00:00",
-      "url": "https://www.youtube.com/watch?v=SDiJ40lCPgw",
-      "videoId": "SDiJ40lCPgw"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Extreme Hide And Seek Challenge at the playground 🛝",
-      "published": "2026-12-15T02:24:04+00:00",
-      "url": "https://www.youtube.com/watch?v=gTK_padAldE",
-      "videoId": "gTK_padAldE"
     },
     {
       "channel": "BabyBus",
@@ -1275,13 +582,6 @@
       "videoId": "rnKNyS2FBZo"
     },
     {
-      "channel": "Numberblocks",
-      "title": "🎅 Christmas Counting Fun, Colourful Numbers ⛄❄️ Numberblocks LIVE!  Learning Adventures for Kids!",
-      "published": "2026-12-14T14:58:42+00:00",
-      "url": "https://www.youtube.com/watch?v=Urus5vb2Dp0",
-      "videoId": "Urus5vb2Dp0"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "కుందేలు vs తాబేలు 🐰🐢 చివరికి ఎవరు గెలిచారో చూడండి! 😍 | Telugu Moral Stories🐰 #motivation #shorts",
       "published": "2026-12-14T13:20:45+00:00",
@@ -1294,13 +594,6 @@
       "published": "2026-12-14T13:00:37+00:00",
       "url": "https://www.youtube.com/watch?v=gZrjp4PgM7Q",
       "videoId": "gZrjp4PgM7Q"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "When Dad Walks on the Magic Floor 😂🎺 #funnydad #shorts #animation",
-      "published": "2026-12-14T12:58:45+00:00",
-      "url": "https://www.youtube.com/watch?v=S5Jnhs7yLt4",
-      "videoId": "S5Jnhs7yLt4"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1317,20 +610,6 @@
       "videoId": "VoT4G2fskXA"
     },
     {
-      "channel": "Pinky Corner",
-      "title": "Colorful ABC Song for Kids | Cute Alphabet Characters A to Z | Fun Letter Learning",
-      "published": "2026-12-14T11:10:53+00:00",
-      "url": "https://www.youtube.com/watch?v=XqtjX6WgcjU",
-      "videoId": "XqtjX6WgcjU"
-    },
-    {
-      "channel": "Numberblocks",
-      "title": "HOW Many Sleeps Until Christmas? | Numberblocks #shorts",
-      "published": "2026-12-14T11:00:30+00:00",
-      "url": "https://www.youtube.com/watch?v=X_jvrH6khls",
-      "videoId": "X_jvrH6khls"
-    },
-    {
       "channel": "Little Baby Bum",
       "title": "ABCs Outer Space | Alphabet Learning #short #LBB #nurseryrhymes",
       "published": "2026-12-14T08:45:06+00:00",
@@ -1345,13 +624,6 @@
       "videoId": "uKqMc7CMUjk"
     },
     {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Can You Describe the Sound of Cutting Glass Fruit? #fruit #asmr #asmrsounds",
-      "published": "2026-12-13T23:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=ZuwFSKpJtco",
-      "videoId": "ZuwFSKpJtco"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "جاد وأصدقاء LEGO 🍬 | مطاردة الراكون وسر سلة الحلوى!",
       "published": "2026-12-13T18:00:33+00:00",
@@ -1364,13 +636,6 @@
       "published": "2026-12-13T13:00:21+00:00",
       "url": "https://www.youtube.com/watch?v=vGjigNyA-4A",
       "videoId": "vGjigNyA-4A"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Let’s Wash Our Hands! 🧼 Healthy Habits & Colors for Kids | Nursery Rhymes",
-      "published": "2026-12-13T12:52:22+00:00",
-      "url": "https://www.youtube.com/watch?v=f5z9XF52ui0",
-      "videoId": "f5z9XF52ui0"
     },
     {
       "channel": "Kidz Toons",
@@ -1401,20 +666,6 @@
       "videoId": "0_jMf5gJqpo"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Deck the Halls, Ha Ha Ha Ha Ha! #Shorts #babysongs #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-13T07:00:10+00:00",
-      "url": "https://www.youtube.com/watch?v=xlGv9ME4IzA",
-      "videoId": "xlGv9ME4IzA"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Big, Medium and small plate challenge",
-      "published": "2026-12-13T04:08:21+00:00",
-      "url": "https://www.youtube.com/watch?v=iex6-vekb8M",
-      "videoId": "iex6-vekb8M"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "🦁సింహాన్ని ఓడించిన తెలివైన కుందేలు🐰| Lion and Rabbit Moral Story | Telugu Neethi Kathalu #motivation",
       "published": "2026-12-13T01:53:02+00:00",
@@ -1427,20 +678,6 @@
       "published": "2026-12-12T23:00:39+00:00",
       "url": "https://www.youtube.com/watch?v=gXsHqe2NZ2U",
       "videoId": "gXsHqe2NZ2U"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "[Full Episodes] Where Did My Tail Go? | Missing Items Compilation | Pinkfong Official",
-      "published": "2026-12-12T23:00:30+00:00",
-      "url": "https://www.youtube.com/watch?v=bysdptuYae8",
-      "videoId": "bysdptuYae8"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "His reaction to the elephant is priceless 🐘❤️ #cute #shorts #animation",
-      "published": "2026-12-12T13:30:07+00:00",
-      "url": "https://www.youtube.com/watch?v=3hI3GzNKbm0",
-      "videoId": "3hI3GzNKbm0"
     },
     {
       "channel": "Little Baby Bum",
@@ -1485,25 +722,11 @@
       "videoId": "0kUNUHrecLc"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Jingle Bells + Deck the Halls & Christmas Songs for Kids | 19 Min | ChuChu TV",
-      "published": "2026-12-12T07:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=EKJ5zXu3olU",
-      "videoId": "EKJ5zXu3olU"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "Truck vs Volcano: Can a Truck Survive a Volcano? 🌋 | Who Survives?",
       "published": "2026-12-12T04:30:16+00:00",
       "url": "https://www.youtube.com/watch?v=bpDKDfhCHJQ",
       "videoId": "bpDKDfhCHJQ"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Clean up song for children",
-      "published": "2026-12-11T21:19:30+00:00",
-      "url": "https://www.youtube.com/watch?v=xDdv5csk9U8",
-      "videoId": "xDdv5csk9U8"
     },
     {
       "channel": "MoodNMotion",
@@ -1534,46 +757,11 @@
       "videoId": "CMU4Q22Tqq8"
     },
     {
-      "channel": "Chloe and Koko TV",
-      "title": "The Dinosaur Song 🦕 Learn Dinosaur Names & Counting | Chloe & Koko",
-      "published": "2026-12-11T12:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=O3Rhy87_Ivo",
-      "videoId": "O3Rhy87_Ivo"
-    },
-    {
       "channel": "BabyBus",
       "title": "Kids Turn Into Superheroes in a Superhero School | Learn Colors | Kids Songs | BabyBus",
       "published": "2026-12-11T10:30:38+00:00",
       "url": "https://www.youtube.com/watch?v=TJku8Gezq94",
       "videoId": "TJku8Gezq94"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "ChuChu Toy Train Christmas ABC Song - Part 4 #Shorts #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-11T07:00:38+00:00",
-      "url": "https://www.youtube.com/watch?v=Y_ZZGkrlQ90",
-      "videoId": "Y_ZZGkrlQ90"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "🔴 LIVE! 24 Hours of Winter Baby Shark Dance ❄️ | Christmas Special Winter Sharks | @PinkfongLIVE",
-      "published": "2026-12-11T04:12:11+00:00",
-      "url": "https://www.youtube.com/watch?v=X-95mg4mKfA",
-      "videoId": "X-95mg4mKfA"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "[🎅 NEW] Santa's Sleigh is Falling Down | Christmas Songs for Kids | Pinkfong Official",
-      "published": "2026-12-10T23:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=Su2QuUN8OVw",
-      "videoId": "Su2QuUN8OVw"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Wait, is that a puppy on a vacuum? 🧐🐕 #cartoon #cuteanimals #shorts",
-      "published": "2026-12-10T14:37:30+00:00",
-      "url": "https://www.youtube.com/watch?v=i2P3_UHcGDQ",
-      "videoId": "i2P3_UHcGDQ"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1604,27 +792,6 @@
       "videoId": "be8STh12__0"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "The Spirit of Christmas | Santa Claus Is Coming | Christmas Songs for Kids in 4K",
-      "published": "2026-12-10T07:00:19+00:00",
-      "url": "https://www.youtube.com/watch?v=TKqYVKZMYjU",
-      "videoId": "TKqYVKZMYjU"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "🎅 Knock, Knock! Is That Santa? Watch the full episode @Pinkfong #merrychristmas #holiday",
-      "published": "2026-12-09T23:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=6a_omrmlV_w",
-      "videoId": "6a_omrmlV_w"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Вest Christmas Songs for Kids | Jingle Bells, Deck the Halls + MORE! | KITO  Nursery Rhymes",
-      "published": "2026-12-09T14:00:17+00:00",
-      "url": "https://www.youtube.com/watch?v=Rt14-e3FE1A",
-      "videoId": "Rt14-e3FE1A"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "Learn Colors with Construction Vehicles | Truck Parade for Kids",
       "published": "2026-12-09T13:30:05+00:00",
@@ -1646,13 +813,6 @@
       "videoId": "Tn1ANjNO4zQ"
     },
     {
-      "channel": "Bubble Toon TV",
-      "title": "The moment he realized he got a puppy 😭🎁 #heartwarming #shorts",
-      "published": "2026-12-09T12:56:31+00:00",
-      "url": "https://www.youtube.com/watch?v=oJeGM-Nx5Yw",
-      "videoId": "oJeGM-Nx5Yw"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "🐰 చిన్న కుందేలు గొప్ప సహాయం! 🐦Telugu Moral Stories for Kids#shorts #motivation #rabbit #moralstories",
       "published": "2026-12-09T12:34:07+00:00",
@@ -1665,41 +825,6 @@
       "published": "2026-12-09T10:30:36+00:00",
       "url": "https://www.youtube.com/watch?v=hAY1fCU8MJ4",
       "videoId": "hAY1fCU8MJ4"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "ChuChu Toy Train Christmas ABC Song - Part 3 #Shorts #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-09T07:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=5NyQrxD7QyI",
-      "videoId": "5NyQrxD7QyI"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Don’t Be Afraid Song",
-      "published": "2026-12-09T03:20:55+00:00",
-      "url": "https://www.youtube.com/watch?v=AFCNj4qhjTA",
-      "videoId": "AFCNj4qhjTA"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Be brave, Do not fear | song for kids | pre-school & Kindergarten",
-      "published": "2026-12-09T03:16:54+00:00",
-      "url": "https://www.youtube.com/watch?v=_UoMukpK80I",
-      "videoId": "_UoMukpK80I"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "50 States - USA States and Capital | Independence | Geography Explained",
-      "published": "2026-12-09T01:29:00+00:00",
-      "url": "https://www.youtube.com/watch?v=TvBj3XdQfsE",
-      "videoId": "TvBj3XdQfsE"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Where Are My Colors? | We Wish You a Colorful Christmas | Learn Colors | Pinkfong Official",
-      "published": "2026-12-08T23:00:27+00:00",
-      "url": "https://www.youtube.com/watch?v=njpojWnTzhE",
-      "videoId": "njpojWnTzhE"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1723,34 +848,6 @@
       "videoId": "K-oyPmEur3U"
     },
     {
-      "channel": "ChuChu TV",
-      "title": "Rain, Rain on Christmas Day | Christmas Songs for Babies & Kids in 4K | ChuChu TV",
-      "published": "2026-12-08T07:00:00+00:00",
-      "url": "https://www.youtube.com/watch?v=8YvWCyNOWSA",
-      "videoId": "8YvWCyNOWSA"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Happy birthday song",
-      "published": "2026-12-08T06:46:34+00:00",
-      "url": "https://www.youtube.com/watch?v=DN3l0lCKJAc",
-      "videoId": "DN3l0lCKJAc"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Animal Sounds song for kids | Learn & recognize animal sounds 🦓 🦒 Pre-school & Kindergarten",
-      "published": "2026-12-08T02:36:58+00:00",
-      "url": "https://www.youtube.com/watch?v=eLRfQblbQvw",
-      "videoId": "eLRfQblbQvw"
-    },
-    {
-      "channel": "Bumble Bloom Kids",
-      "title": "Milo's Tiger Cub Playtime Adventure! | Funny Kids Songs & Nursery Rhymes | 3D Animation",
-      "published": "2026-12-07T14:30:05+00:00",
-      "url": "https://www.youtube.com/watch?v=xuQvWngdIkI",
-      "videoId": "xuQvWngdIkI"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "Dump Truck Cartoon | Dozer Saves the Sandy Road! | Kids Construction Video #shorts",
       "published": "2026-12-07T13:30:38+00:00",
@@ -1765,60 +862,11 @@
       "videoId": "lMskrPr9DPg"
     },
     {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Santa Thief Baby Shark (Music Video) | ✨ The Santa Contest ✨ In Cinemas Dec 4 🎬",
-      "published": "2026-12-07T12:00:39+00:00",
-      "url": "https://www.youtube.com/watch?v=OxqQKDxPyRI",
-      "videoId": "OxqQKDxPyRI"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "Itsy Bitsy Christmas Tree - Part 1 #Shorts #babysongs #nurseryrhymes #merrychristmas #ChuChuTV100M",
-      "published": "2026-12-07T07:00:38+00:00",
-      "url": "https://www.youtube.com/watch?v=QIieEvRRtNg",
-      "videoId": "QIieEvRRtNg"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Graduation Song for Kids Final Goodbye for Preschool and Kindergarten beautiful Ceremony.",
-      "published": "2026-12-07T02:51:32+00:00",
-      "url": "https://www.youtube.com/watch?v=Zkjwue6H5no",
-      "videoId": "Zkjwue6H5no"
-    },
-    {
-      "channel": "Pinkfong – Baby Shark",
-      "title": "Boo Boo! The Police Car Is Sick! Watch the Full Episode @Pinkfong #hoipoipinkfong",
-      "published": "2026-12-06T23:00:26+00:00",
-      "url": "https://www.youtube.com/watch?v=M3H0rzgjN_o",
-      "videoId": "M3H0rzgjN_o"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Is this the most wholesome Christmas tradition ever? 🎄✨ #holiday #family",
-      "published": "2026-12-06T16:43:08+00:00",
-      "url": "https://www.youtube.com/watch?v=0qT5ieHekyE",
-      "videoId": "0qT5ieHekyE"
-    },
-    {
       "channel": "BabyBus",
       "title": "Baby Shark Surprise Eggs 🔴 |  Learn Colors with Sharks 🟡🟢🔵 | Nursery Rhymes & Kids Songs | BabyBus",
       "published": "2026-12-06T10:30:29+00:00",
       "url": "https://www.youtube.com/watch?v=1lrhQ0pGWM0",
       "videoId": "1lrhQ0pGWM0"
-    },
-    {
-      "channel": "ChuChu TV",
-      "title": "Sounds of Joy | Christmas Song for Kids with Santa & ChuChu TV Friends in 4K",
-      "published": "2026-12-06T07:00:02+00:00",
-      "url": "https://www.youtube.com/watch?v=c6QfuXumPBo",
-      "videoId": "c6QfuXumPBo"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Jingle Bells Jingle Bells 🎅🎁| Santa's Christmas Eve Journey|  Christmas Cartoon for Kids",
-      "published": "2026-12-05T22:05:40+00:00",
-      "url": "https://www.youtube.com/watch?v=VxVeuJkXGvs",
-      "videoId": "VxVeuJkXGvs"
     },
     {
       "channel": "MoodNMotion",
@@ -1828,67 +876,11 @@
       "videoId": "DgnX_JgReCs"
     },
     {
-      "channel": "Lily's World",
-      "title": "Never Eat Snow Off the Ground! ❄️🦠 #shorts  #kidsshorts",
-      "published": "2026-12-04T18:41:56+00:00",
-      "url": "https://www.youtube.com/watch?v=tZZcM5-RgMs",
-      "videoId": "tZZcM5-RgMs"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "JCB Digs a Big Hole! 🚜 Count 1 to 5 | JCB Cartoon for Kids #shorts",
       "published": "2026-12-04T13:30:22+00:00",
       "url": "https://www.youtube.com/watch?v=09JmCYdvhoM",
       "videoId": "09JmCYdvhoM"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Meet the Giant Whale! 🌊 | Sea Animals for Kids with Uzi & Friends",
-      "published": "2026-12-04T13:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=7NFJ-o3LZ0o",
-      "videoId": "7NFJ-o3LZ0o"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "The Ocean Animals Song 🐢 Learn Sea Animals & Counting | Chloe & Koko",
-      "published": "2026-12-04T12:00:03+00:00",
-      "url": "https://www.youtube.com/watch?v=0LtiOflz6Rc",
-      "videoId": "0LtiOflz6Rc"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "How to Build a Snowman",
-      "published": "2026-12-03T18:38:24+00:00",
-      "url": "https://www.youtube.com/watch?v=W3spZ0ibgwE",
-      "videoId": "W3spZ0ibgwE"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Mommy, I’m Scared! 😱 | Sweet Bedtime Cartoon for kids⭐️ | kids funny time",
-      "published": "2026-12-03T13:04:18+00:00",
-      "url": "https://www.youtube.com/watch?v=aefHlNs-Tj4",
-      "videoId": "aefHlNs-Tj4"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Guess the Shape! 🔺 It's a Triangle! #shorts #shapequiz #quiz #shorts",
-      "published": "2026-12-03T12:37:48+00:00",
-      "url": "https://www.youtube.com/watch?v=mCEuH3Hy9lQ",
-      "videoId": "mCEuH3Hy9lQ"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Bibi the Little Fox and the Creaky Hallway | Cozy Bedtime Story",
-      "published": "2026-12-03T00:15:19+00:00",
-      "url": "https://www.youtube.com/watch?v=CRcyvRDnI2U",
-      "videoId": "CRcyvRDnI2U"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "KITO'S MAGICAL CHRISTMAS ADVENTURE  | Santa's Missing Presents!",
-      "published": "2026-12-02T14:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=dsppBIHHdic",
-      "videoId": "dsppBIHHdic"
     },
     {
       "channel": "MoodNMotion",
@@ -1898,74 +890,11 @@
       "videoId": "xPnY3cOh6ds"
     },
     {
-      "channel": "Bubble Toon TV",
-      "title": "Can We Save This Muddy Toy Truck? 🚛🧼 #satisfying #shorts",
-      "published": "2026-12-02T12:00:36+00:00",
-      "url": "https://www.youtube.com/watch?v=h3QwHTTtzO4",
-      "videoId": "h3QwHTTtzO4"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "The Baby Yeti Who Was Scared of His Own Sneeze 🤧❄️",
-      "published": "2026-12-02T00:15:18+00:00",
-      "url": "https://www.youtube.com/watch?v=tbngHPpOT18",
-      "videoId": "tbngHPpOT18"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Never Put Hands Out the Car! 🚗 #shorts",
-      "published": "2026-12-01T16:08:48+00:00",
-      "url": "https://www.youtube.com/watch?v=Hq05vxJuldA",
-      "videoId": "Hq05vxJuldA"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "I Want It! | Apple and Banana 🍎🍌 |@ZOOZIVATVofficial",
-      "published": "2026-12-01T14:42:26+00:00",
-      "url": "https://www.youtube.com/watch?v=1frd4nf6zEE",
-      "videoId": "1frd4nf6zEE"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "The Gosling Who Gave Back the Golden Egg 🥚✨",
-      "published": "2026-12-01T00:15:20+00:00",
-      "url": "https://www.youtube.com/watch?v=g7wZX3Q5aWQ",
-      "videoId": "g7wZX3Q5aWQ"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Golden Rules of the Elevator! 🛗🛑 #shorts  #kidsshorts",
-      "published": "2026-11-30T16:53:28+00:00",
-      "url": "https://www.youtube.com/watch?v=lGXr62v3db0",
-      "videoId": "lGXr62v3db0"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "☀️Good Morning, Mommy & Daddy! | Baby’s Happy Morning Routine | Episode 1 #goodmorning",
-      "published": "2026-11-30T13:31:09+00:00",
-      "url": "https://www.youtube.com/watch?v=TbXCdCVCzG8",
-      "videoId": "TbXCdCVCzG8"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "JCB cartoon | Jaggu JCB Saves the Dump Truck!",
       "published": "2026-11-30T13:30:08+00:00",
       "url": "https://www.youtube.com/watch?v=aZeN3cHmUJY",
       "videoId": "aZeN3cHmUJY"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Can You Count to 10? 🎈 Magic Bridge Adventure for Kids",
-      "published": "2026-11-30T12:25:04+00:00",
-      "url": "https://www.youtube.com/watch?v=Ud9CS_LYToI",
-      "videoId": "Ud9CS_LYToI"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Baby Vole Tries to Catch the Sound of Rain in a Jar 🌧️",
-      "published": "2026-11-30T00:15:50+00:00",
-      "url": "https://www.youtube.com/watch?v=fIleleHwT8k",
-      "videoId": "fIleleHwT8k"
     },
     {
       "channel": "KidsMegaHub",
@@ -1975,32 +904,11 @@
       "videoId": "wML2FLweMCI"
     },
     {
-      "channel": "Pip the Kiwi",
-      "title": "The Shy Fox Kit Whose Tiny Whisper Saved the Market",
-      "published": "2026-11-29T00:15:32+00:00",
-      "url": "https://www.youtube.com/watch?v=jf2vibdFHsg",
-      "videoId": "jf2vibdFHsg"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "JCB Cartoon for Kids | Road Roller, Drilling Rig & Wrecking Ball | Construction Vehicles",
       "published": "2026-11-28T04:30:19+00:00",
       "url": "https://www.youtube.com/watch?v=8jrXcnHdyf0",
       "videoId": "8jrXcnHdyf0"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Baby Panda Gets Lost in the Mist and Plays Peekaboo to Find Mama",
-      "published": "2026-11-28T00:15:24+00:00",
-      "url": "https://www.youtube.com/watch?v=5Daj0MsUW-A",
-      "videoId": "5Daj0MsUW-A"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Never Poke a Turtle’s Shell! 🛑🐢 #shorts  #kidsshorts",
-      "published": "2026-11-27T17:28:55+00:00",
-      "url": "https://www.youtube.com/watch?v=_6UOFe7ugjw",
-      "videoId": "_6UOFe7ugjw"
     },
     {
       "channel": "MoodNMotion",
@@ -2010,60 +918,11 @@
       "videoId": "7VbTGXheqHE"
     },
     {
-      "channel": "Chloe and Koko TV",
-      "title": "The Bedtime Routine Songs 🛁🪥🌙 Bath, Brush Teeth & Sleepy Time | Chloe & Koko",
-      "published": "2026-11-27T12:00:39+00:00",
-      "url": "https://www.youtube.com/watch?v=0oQM0jivj4g",
-      "videoId": "0oQM0jivj4g"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "Guess the Fruit? 🍓 It's a Strawberry! With Uzi & Friends! #shorts #strawberry #guess",
-      "published": "2026-11-27T03:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=YeWLLybV52A",
-      "videoId": "YeWLLybV52A"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Yara the Duckling and the Puddle That Disappeared 🦆💧",
-      "published": "2026-11-27T00:15:20+00:00",
-      "url": "https://www.youtube.com/watch?v=fFVKO-UJJj4",
-      "videoId": "fFVKO-UJJj4"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Stop Tapping the Fish Tank! 🐠⚠️ #shorts  #kidsshorts",
-      "published": "2026-11-26T18:24:02+00:00",
-      "url": "https://www.youtube.com/watch?v=SyqaXsYqbPg",
-      "videoId": "SyqaXsYqbPg"
-    },
-    {
       "channel": "Super Simple Songs",
       "title": "Top 20 Kids Christmas Songs | 🎁🎄🎅 Happy Holidays from Super Simple Songs!",
       "published": "2026-11-26T15:00:37+00:00",
       "url": "https://www.youtube.com/watch?v=-3AsLwDYFKs",
       "videoId": "-3AsLwDYFKs"
-    },
-    {
-      "channel": "Bubble Toon TV",
-      "title": "What is under the cloth?! 🍍😱 #cute #animation #surprise",
-      "published": "2026-11-26T12:29:58+00:00",
-      "url": "https://www.youtube.com/watch?v=oupiQoH2lsU",
-      "videoId": "oupiQoH2lsU"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "Count the Dream Sheep! 🐑 1-2-3-4 | Chloe & Koko #shorts",
-      "published": "2026-11-26T12:00:09+00:00",
-      "url": "https://www.youtube.com/watch?v=x8UNArLZ3XU",
-      "videoId": "x8UNArLZ3XU"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Olu the Baby Octopus and His Eight Squishy Hugs 🐙💜",
-      "published": "2026-11-26T00:15:32+00:00",
-      "url": "https://www.youtube.com/watch?v=7hMBsflMr-U",
-      "videoId": "7hMBsflMr-U"
     },
     {
       "channel": "Jad Learning World",
@@ -2073,60 +932,11 @@
       "videoId": "vtbqQaqSFus"
     },
     {
-      "channel": "Kiddies Kito World",
-      "title": "KITO'S MAGICAL SCHOOL BUS ADVENTURE! | Wheels on the Bus & Fun Learning Songs for Kids",
-      "published": "2026-11-25T14:00:01+00:00",
-      "url": "https://www.youtube.com/watch?v=HpGSx632tLI",
-      "videoId": "HpGSx632tLI"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "Excavator Parts 🚜 Bucket, Boom, Tracks | Excavator for Kids",
       "published": "2026-11-25T13:30:06+00:00",
       "url": "https://www.youtube.com/watch?v=f9l0N7WgHQw",
       "videoId": "f9l0N7WgHQw"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Otis the Ox Calf Rings the Midnight Bell Too Early 🔔",
-      "published": "2026-11-25T00:15:34+00:00",
-      "url": "https://www.youtube.com/watch?v=Mvp-pg-0TRk",
-      "videoId": "Mvp-pg-0TRk"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Never Touch Butterfly Wings! 🦋✋ #shorts  #kidsshorts",
-      "published": "2026-11-24T16:28:52+00:00",
-      "url": "https://www.youtube.com/watch?v=WgTKX1IQ20Q",
-      "videoId": "WgTKX1IQ20Q"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "Silly Koko Sleeps Upside Down! 🐒💤 | Chloe & Koko #shorts",
-      "published": "2026-11-24T12:00:05+00:00",
-      "url": "https://www.youtube.com/watch?v=u9z4rfzEHL0",
-      "videoId": "u9z4rfzEHL0"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "😱 TWO BABIES FIGHT OVER ONE GIANT COOKIE! 🍪😂 | Funny 3D Cartoon @ZOOZIVATVofficial",
-      "published": "2026-11-24T10:31:06+00:00",
-      "url": "https://www.youtube.com/watch?v=WOgTWfRz4fs",
-      "videoId": "WOgTWfRz4fs"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Hugo the Hiccuping Hedgehog 🦔 A Squeaky Bedtime Story",
-      "published": "2026-11-24T00:15:41+00:00",
-      "url": "https://www.youtube.com/watch?v=g50ZMm_AI_Q",
-      "videoId": "g50ZMm_AI_Q"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Never Grab a Bunny’s Ears! 🐰🛑 #shorts  #kidsshorts",
-      "published": "2026-11-23T16:54:52+00:00",
-      "url": "https://www.youtube.com/watch?v=JCJEeLhD0CQ",
-      "videoId": "JCJEeLhD0CQ"
     },
     {
       "channel": "MoodNMotion",
@@ -2136,60 +946,11 @@
       "videoId": "W-7xDBMJHbw"
     },
     {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppy & Cat 😂🐶🐱 | Cutest Baby & Pets Ever!@ZoozivaTv",
-      "published": "2026-11-23T13:26:12+00:00",
-      "url": "https://www.youtube.com/watch?v=l1E6yL17iXo",
-      "videoId": "l1E6yL17iXo"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Luna the Little Lamb Forgot Her Lullaby 🐑 A Bedtime Story",
-      "published": "2026-11-23T00:15:36+00:00",
-      "url": "https://www.youtube.com/watch?v=Dd6HMl7O2Ac",
-      "videoId": "Dd6HMl7O2Ac"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Never Feed Bread to Ducks! 🦆🚫 #shorts #kidsshorts",
-      "published": "2026-11-22T18:51:02+00:00",
-      "url": "https://www.youtube.com/watch?v=dS46GzSh_qE",
-      "videoId": "dS46GzSh_qE"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "One Big Yawn... DREAM TIME! 🌙✨ | Chloe & Koko #shorts",
-      "published": "2026-11-22T12:00:18+00:00",
-      "url": "https://www.youtube.com/watch?v=yj9WYAmj-_M",
-      "videoId": "yj9WYAmj-_M"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "The Mouse Who Mistook the Moon for Cheese 🧀🌕 | Bedtime Story for Kids",
-      "published": "2026-11-22T00:15:34+00:00",
-      "url": "https://www.youtube.com/watch?v=FaYvLeKMEhQ",
-      "videoId": "FaYvLeKMEhQ"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens 🐶🐱👶| NonStop Laughing & Giggles@ZOOZIVATVofficial",
-      "published": "2026-11-21T13:05:01+00:00",
-      "url": "https://www.youtube.com/watch?v=6sGMri7Oj5E",
-      "videoId": "6sGMri7Oj5E"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "🐷 12 FARM ANIMALS CHALLENGE! Can You Name Them All? 🐔#shorts",
       "published": "2026-11-21T13:00:14+00:00",
       "url": "https://www.youtube.com/watch?v=MNMOdFBQynU",
       "videoId": "MNMOdFBQynU"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "The Baby Deer Who Lost Her Dandelion Wish 🦌✨ Bedtime Story",
-      "published": "2026-11-21T00:15:49+00:00",
-      "url": "https://www.youtube.com/watch?v=HsM15CZaST4",
-      "videoId": "HsM15CZaST4"
     },
     {
       "channel": "MoodNMotion",
@@ -2199,27 +960,6 @@
       "videoId": "Kpng0S_W6WI"
     },
     {
-      "channel": "Chloe and Koko TV",
-      "title": "The Sleepy Song 🌙 Goodnight Song & Counting Sheep | Chloe & Koko",
-      "published": "2026-11-20T12:00:26+00:00",
-      "url": "https://www.youtube.com/watch?v=DEfC2ulRuyw",
-      "videoId": "DEfC2ulRuyw"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens🐶🐱👶| NonStop Laughing & Giggles | CuteAnimals for Kids",
-      "published": "2026-11-20T11:48:37+00:00",
-      "url": "https://www.youtube.com/watch?v=rJA2vtMcnIU",
-      "videoId": "rJA2vtMcnIU"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "Tobi the Tortoise Carries a Sleepy Star Home | Bedtime Story",
-      "published": "2026-11-20T00:15:38+00:00",
-      "url": "https://www.youtube.com/watch?v=m5w2xhsA988",
-      "videoId": "m5w2xhsA988"
-    },
-    {
       "channel": "Super Simple Songs",
       "title": "We Are Elves | @NoodleAndPals make toys in Santa's workshop! | Christmas Song | Super Simple Songs",
       "published": "2026-11-19T15:00:08+00:00",
@@ -2227,53 +967,11 @@
       "videoId": "16LdAdVN0q0"
     },
     {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens🐶🐱👶| NonStop Laughing & Giggles@ZOOZIVATVofficial",
-      "published": "2026-11-19T13:17:54+00:00",
-      "url": "https://www.youtube.com/watch?v=P82zRFQW6MY",
-      "videoId": "P82zRFQW6MY"
-    },
-    {
-      "channel": "Pip the Kiwi",
-      "title": "The Baby Zebra Who Lost Her Stripes 🦓 A Sweet Bedtime Story",
-      "published": "2026-11-19T00:15:40+00:00",
-      "url": "https://www.youtube.com/watch?v=LxHN9LxyWt0",
-      "videoId": "LxHN9LxyWt0"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "One two three four | Learn number | with slide | YouTube kids 🧒@ZOOZIVATVofficial #kindergarten",
-      "published": "2026-11-18T20:28:47+00:00",
-      "url": "https://www.youtube.com/watch?v=cVN6sJQCHRk",
-      "videoId": "cVN6sJQCHRk"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Who Better Dance in Dance Battle 💃 #shorts  #kidsshorts",
-      "published": "2026-11-18T18:08:29+00:00",
-      "url": "https://www.youtube.com/watch?v=1bqEQVjBQa0",
-      "videoId": "1bqEQVjBQa0"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "🚨 KITO'S BIG RESCUE ADVENTURE!",
-      "published": "2026-11-18T14:00:10+00:00",
-      "url": "https://www.youtube.com/watch?v=6PbKFXQPDgA",
-      "videoId": "6PbKFXQPDgA"
-    },
-    {
       "channel": "MoodNMotion",
       "title": "Tractor Cartoon for Kids 🚜 Learn Tractor Parts | Tractor Video",
       "published": "2026-11-18T13:30:08+00:00",
       "url": "https://www.youtube.com/watch?v=PvvVD8oH3y0",
       "videoId": "PvvVD8oH3y0"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with cat & Dog🐶👶| Non Stop Baby Laughing & Giggles@ZOOZIVATVofficial",
-      "published": "2026-11-18T11:30:01+00:00",
-      "url": "https://www.youtube.com/watch?v=w7a67ECUBPk",
-      "videoId": "w7a67ECUBPk"
     },
     {
       "channel": "KidsMegaHub",
@@ -2297,13 +995,6 @@
       "videoId": "Svuyd7JocDM"
     },
     {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens🐶🐱👶| NonStop Laughing & Giggles@ZOOZIVATVofficial",
-      "published": "2026-11-17T11:30:01+00:00",
-      "url": "https://www.youtube.com/watch?v=lzn_bMbo9cw",
-      "videoId": "lzn_bMbo9cw"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "🦔 فلفول والأصدقاء يركضون معًا! | أغنية المِساحة الشخصية للأطفال 🌼",
       "published": "2026-11-16T19:30:27+00:00",
@@ -2311,39 +1002,11 @@
       "videoId": "_FPQYvoAQ24"
     },
     {
-      "channel": "Lily's World",
-      "title": "Try Not To Laugh challenge 😂💃 #shorts",
-      "published": "2026-11-16T16:53:31+00:00",
-      "url": "https://www.youtube.com/watch?v=Nw-QpJHm-tI",
-      "videoId": "Nw-QpJHm-tI"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens🐶🐱👶| NonStop Laughing & Giggles@ZOOZIVATVofficial",
-      "published": "2026-11-16T11:30:03+00:00",
-      "url": "https://www.youtube.com/watch?v=dirM0XAN1E0",
-      "videoId": "dirM0XAN1E0"
-    },
-    {
       "channel": "Jad Learning World",
       "title": "هل يعرف طفلك حدوده؟ 🦔 | أغنية فلفول الجديدة",
       "published": "2026-11-15T19:30:07+00:00",
       "url": "https://www.youtube.com/watch?v=_rDkbCQIfhI",
       "videoId": "_rDkbCQIfhI"
-    },
-    {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Puppies & Kittens🐶🐱👶| NonStop Laughing & Giggles @ZOOZIVATVofficial",
-      "published": "2026-11-15T15:57:14+00:00",
-      "url": "https://www.youtube.com/watch?v=gfE78viHXTQ",
-      "videoId": "gfE78viHXTQ"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Professor Leo tries to read Upside Down 😂 #shorts  #kidsshorts",
-      "published": "2026-11-15T15:32:38+00:00",
-      "url": "https://www.youtube.com/watch?v=4WTmORnSQbE",
-      "videoId": "4WTmORnSQbE"
     },
     {
       "channel": "KidsMegaHub",
@@ -2360,41 +1023,6 @@
       "videoId": "x5pbLMu1K00"
     },
     {
-      "channel": "ZOOZIVA TV",
-      "title": "Funny Baby Moments with Cat & Dog🐶👶| Non Stop BabyLaughing & Giggles | CutePuppies & Kittens",
-      "published": "2026-11-14T11:30:01+00:00",
-      "url": "https://www.youtube.com/watch?v=HiTWWUF5AQA",
-      "videoId": "HiTWWUF5AQA"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "Sky & Seasons Songs 🌈❄️ Learn Weather & the Four Seasons | Chloe & Koko",
-      "published": "2026-11-13T12:00:31+00:00",
-      "url": "https://www.youtube.com/watch?v=lQs5etRHlek",
-      "videoId": "lQs5etRHlek"
-    },
-    {
-      "channel": "Lily's World",
-      "title": "Who Made That Funny Sound?! 😂🦆 #shorts  #kidsshorts",
-      "published": "2026-11-13T11:38:37+00:00",
-      "url": "https://www.youtube.com/watch?v=roW7yPuyqvk",
-      "videoId": "roW7yPuyqvk"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Jump in the Puddles | Rainy Day with Toddlers | Kito Nursery Rhymes & Kids Songs",
-      "published": "2026-11-12T14:00:33+00:00",
-      "url": "https://www.youtube.com/watch?v=CHc1ZvNzTtA",
-      "videoId": "CHc1ZvNzTtA"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "Count the Four Seasons! 🌸☀️🍂❄️ | Chloe & Koko #shorts",
-      "published": "2026-11-12T12:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=3AzXkoqLFUM",
-      "videoId": "3AzXkoqLFUM"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "10 AMAZING ANIMALS & THEIR INCREDIBLE SOUNDS! 🦁🐘 | Animal Sounds for Kids | KidsMegaHub #shorts",
       "published": "2026-11-12T07:00:38+00:00",
@@ -2402,25 +1030,11 @@
       "videoId": "s7zaqp66524"
     },
     {
-      "channel": "Chloe and Koko TV",
-      "title": "Don't Eat the Snowman's Nose! 🥕⛄ | Chloe & Koko #shorts",
-      "published": "2026-11-10T12:00:23+00:00",
-      "url": "https://www.youtube.com/watch?v=SDG6oCbCPTg",
-      "videoId": "SDG6oCbCPTg"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "10 Wild Animals in English 🦁 | Can You Guess the Last Animal? 🦒 #shorts",
       "published": "2026-11-09T07:00:20+00:00",
       "url": "https://www.youtube.com/watch?v=NBVteK8NfH8",
       "videoId": "NBVteK8NfH8"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "Koko Catches a Snowflake! ❄️ | Chloe & Koko #shorts",
-      "published": "2026-11-08T12:00:40+00:00",
-      "url": "https://www.youtube.com/watch?v=-Gcgax_JxFk",
-      "videoId": "-Gcgax_JxFk"
     },
     {
       "channel": "Jad Learning World",
@@ -2435,13 +1049,6 @@
       "published": "2026-11-06T19:30:09+00:00",
       "url": "https://www.youtube.com/watch?v=O28e0jL98Zk",
       "videoId": "O28e0jL98Zk"
-    },
-    {
-      "channel": "Chloe and Koko TV",
-      "title": "The Seasons Song 🌸☀️🍂❄️ Learn Seasons & Counting | Chloe & Koko",
-      "published": "2026-11-06T12:00:15+00:00",
-      "url": "https://www.youtube.com/watch?v=qdZV1O7YdKg",
-      "videoId": "qdZV1O7YdKg"
     },
     {
       "channel": "KidsMegaHub",
@@ -2465,32 +1072,11 @@
       "videoId": "PIWYVP6hBEM"
     },
     {
-      "channel": "Chloe and Koko TV",
-      "title": "Count With Us! ☀️🪁☔ 1-2-3-4 | Chloe & Koko #shorts",
-      "published": "2026-11-05T12:00:28+00:00",
-      "url": "https://www.youtube.com/watch?v=l9y-tO-8v8U",
-      "videoId": "l9y-tO-8v8U"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Learn Transportation for Kids  | Vehicles, Cars, Trains, Airplanes & More with Kito! | Kids Learning",
-      "published": "2026-11-04T14:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=wApEC5WnUbg",
-      "videoId": "wApEC5WnUbg"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "Amazing Bird Sounds | Can You Guess All 5? | Part 2 #shorts",
       "published": "2026-11-03T07:00:39+00:00",
       "url": "https://www.youtube.com/watch?v=gsciKfW2m0s",
       "videoId": "gsciKfW2m0s"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Kiddies Kito world Live Stream",
-      "published": "2026-10-31T13:14:44+00:00",
-      "url": "https://www.youtube.com/watch?v=zvgTz3QmOHc",
-      "videoId": "zvgTz3QmOHc"
     },
     {
       "channel": "KidsMegaHub",
@@ -2507,13 +1093,6 @@
       "videoId": "XN6OiXLO1to"
     },
     {
-      "channel": "Kiddies Kito World",
-      "title": "Learn ABC Phonics and Letter Sounds with Kito | Toddler Learning Video | Letter Sounds | Speech",
-      "published": "2026-10-28T14:00:37+00:00",
-      "url": "https://www.youtube.com/watch?v=CK88g1SfxmI",
-      "videoId": "CK88g1SfxmI"
-    },
-    {
       "channel": "KidsMegaHub",
       "title": "Guess the Farm Animal by Its Sound! | Cat, Dog, Cow, Horse & Duck #shorts",
       "published": "2026-10-27T07:00:00+00:00",
@@ -2526,13 +1105,6 @@
       "published": "2026-10-24T07:00:22+00:00",
       "url": "https://www.youtube.com/watch?v=3rxwOCGwzDk",
       "videoId": "3rxwOCGwzDk"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "🚨 Emergency Vehicles for Kids with Kito! 🚒🚑 | Police Cars, Fire Trucks & Ambulances | Learn Vehicles",
-      "published": "2026-10-21T14:00:05+00:00",
-      "url": "https://www.youtube.com/watch?v=Es2lWzzGsQs",
-      "videoId": "Es2lWzzGsQs"
     },
     {
       "channel": "KidsMegaHub",
@@ -2556,39 +1128,11 @@
       "videoId": "KKNHyhl6aXU"
     },
     {
-      "channel": "Kiddies Kito World",
-      "title": "LEARN SAFETY RULES TOGETHER WITH KITO! | NURSERY RHYMES COMPILATION FOR KIDS",
-      "published": "2026-10-14T09:00:12+00:00",
-      "url": "https://www.youtube.com/watch?v=AqT2BV-MFyI",
-      "videoId": "AqT2BV-MFyI"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Kito's Farm Animal Adventure",
-      "published": "2026-10-11T09:00:07+00:00",
-      "url": "https://www.youtube.com/watch?v=kWZicUqvApg",
-      "videoId": "kWZicUqvApg"
-    },
-    {
       "channel": "Super Simple Songs",
       "title": "Halloween Night | 🍕 Dress Up As Food You Like for Halloween Night! | Super Simple Songs",
       "published": "2026-10-08T14:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=Ne-ZcF58px4",
       "videoId": "Ne-ZcF58px4"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "🥕 KITO'S HEALTHY FOOD ADVENTURE! Learn Vegetables, Healthy Foods & Good Eating Habits.",
-      "published": "2026-10-07T09:00:16+00:00",
-      "url": "https://www.youtube.com/watch?v=03FwYNuGEX4",
-      "videoId": "03FwYNuGEX4"
-    },
-    {
-      "channel": "Kiddies Kito World",
-      "title": "Brush, Brush, Morning Routine! |  Kito Nursery Rhymes",
-      "published": "2026-10-03T08:00:19+00:00",
-      "url": "https://www.youtube.com/watch?v=SchscFf0q6k",
-      "videoId": "SchscFf0q6k"
     },
     {
       "channel": "Super Simple Songs",
