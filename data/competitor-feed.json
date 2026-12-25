@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:15:57.091Z",
+  "updated_at": "2026-12-25T22:33:55.655Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 26,
@@ -8,6 +8,55 @@
   ],
   "videos": [
     {
+      "channel": "ABC Luma",
+      "title": "Bright Winter Alphabet | Small Letters a to z | ABC Song for Kids #abcsong #alphabetsong #abcs #abcd",
+      "published": "2026-12-25T22:00:37+00:00",
+      "url": "https://www.youtube.com/watch?v=DmChqZD3AAU",
+      "videoId": "DmChqZD3AAU"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "the 5-SECOND RULE Is REAL… and the CLAW Takes Whatever You Drop 🍦",
+      "published": "2026-12-25T21:43:25+00:00",
+      "url": "https://www.youtube.com/watch?v=poJX0YTwG1U",
+      "videoId": "poJX0YTwG1U"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "I Have NO REFLECTION… And Monday Is PICTURE DAY 📸",
+      "published": "2026-12-25T15:29:29+00:00",
+      "url": "https://www.youtube.com/watch?v=23r2Ii328xg",
+      "videoId": "23r2Ii328xg"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Bedtime Routine for Kids! 🌙 | BOBO & BUNNY Learn Healthy Sleep Habits”",
+      "published": "2026-12-25T15:12:05+00:00",
+      "url": "https://www.youtube.com/watch?v=KDfIE_5caqg",
+      "videoId": "KDfIE_5caqg"
+    },
+    {
+      "channel": "Super Simple Songs",
+      "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
+      "published": "2026-12-25T15:03:17+00:00",
+      "url": "https://www.youtube.com/watch?v=wRdG0h6Y6xo",
+      "videoId": "wRdG0h6Y6xo"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Bright ABC Song for Toddlers | A to Z Winter Alphabet | Uppercase & Lowercase Letters",
+      "published": "2026-12-25T14:33:23+00:00",
+      "url": "https://www.youtube.com/watch?v=OAI_kdLczV8",
+      "videoId": "OAI_kdLczV8"
+    },
+    {
+      "channel": "Pinky Corner",
+      "title": "ABC Song A to Z | Colorful Uppercase Alphabet Letters | Learn ABC for Kids",
+      "published": "2026-12-25T13:25:44+00:00",
+      "url": "https://www.youtube.com/watch?v=Z0-bNe5vkFk",
+      "videoId": "Z0-bNe5vkFk"
+    },
+    {
       "channel": "Indra Bikin Rusuh",
       "title": "Indra Kena Tilang Polwan Maya, Sopirnya Ternyata Komandan! 🤣🚔 #shorts",
       "published": "2026-12-25T13:00:39+00:00",
@@ -15,8 +64,15 @@
       "videoId": "YQ6Fxgw2LI4"
     },
     {
+      "channel": "Little Baby Bum",
+      "title": "Merry Christmas! 🎄✨ Holiday Song Medley | Little Baby Bum",
+      "published": "2026-12-25T13:00:31+00:00",
+      "url": "https://www.youtube.com/watch?v=6FDV6kT0XU4",
+      "videoId": "6FDV6kT0XU4"
+    },
+    {
       "channel": "Kidz Toons",
-      "title": "Can You Spot the Shapes? 🔺🔵 Educational Fun for Kids #preschool #kidslearning #colors #shorts",
+      "title": "What Happens When You Count 1 to 5 With Shapes? 🔺💖 #shorts #kidslearning",
       "published": "2026-12-25T13:00:03+00:00",
       "url": "https://www.youtube.com/watch?v=dzKvv0B1RoY",
       "videoId": "dzKvv0B1RoY"
@@ -337,13 +393,6 @@
       "videoId": "MsydDaEyiYE"
     },
     {
-      "channel": "Super Simple Songs",
-      "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
-      "published": "2026-12-23T16:02:50+00:00",
-      "url": "https://www.youtube.com/watch?v=mKcnytTHacc",
-      "videoId": "mKcnytTHacc"
-    },
-    {
       "channel": "Pinky Corner",
       "title": "ABC Song A to Z | 3 Colorful Alphabet Styles | Learn ABC Letters for Kids",
       "published": "2026-12-23T15:46:23+00:00",
@@ -652,13 +701,6 @@
       "videoId": "4xPNzJNyGyg"
     },
     {
-      "channel": "Bunny ABC Kids",
-      "title": "🐔 Feed the Chickens, Then Wash Your Hands! | Healthy Habits for Kids#shorts",
-      "published": "2026-12-22T01:51:23+00:00",
-      "url": "https://www.youtube.com/watch?v=8DBpnsN9u08",
-      "videoId": "8DBpnsN9u08"
-    },
-    {
       "channel": "Bee TV",
       "title": "Why Didn't the Glass Slipper Vanish at Midnight? 👠🕛 The Girl Before Cinderella",
       "published": "2026-12-21T23:13:17+00:00",
@@ -685,13 +727,6 @@
       "published": "2026-12-21T18:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=dPzg71xBvag",
       "videoId": "dPzg71xBvag"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "We Only Get 2 HOURS of Power… So We Pulled the Plug 🔌😏",
-      "published": "2026-12-21T16:08:19+00:00",
-      "url": "https://www.youtube.com/watch?v=zO9UCKsCRWU",
-      "videoId": "zO9UCKsCRWU"
     },
     {
       "channel": "ABC Luma",
@@ -779,17 +814,10 @@
     },
     {
       "channel": "Jad Learning World",
-      "title": "اليمين واليسار للأطفال 😂 | تعلّم مع جاد والراكون",
+      "title": "تحدي اليمين واليسار.. هل تعرف الإجابة؟ 😂 #تحدي #أطفال #ذكاء",
       "published": "2026-12-20T18:00:05+00:00",
       "url": "https://www.youtube.com/watch?v=iyw765eaLCk",
       "videoId": "iyw765eaLCk"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "When the Tide Covers Your LAST STEP, You Leave Town Forever 🌊",
-      "published": "2026-12-20T17:38:41+00:00",
-      "url": "https://www.youtube.com/watch?v=z1mKMN-Wd0M",
-      "videoId": "z1mKMN-Wd0M"
     },
     {
       "channel": "Chloe and Koko TV",
@@ -1114,13 +1142,6 @@
       "videoId": "3XYAhkVS1Bk"
     },
     {
-      "channel": "ABC Luma",
-      "title": "Funny Monster Masks | Capital Letters ABC Song for Toddlers A to Z #abcsong #learnabc #abcs #abcd",
-      "published": "2026-12-17T22:00:34+00:00",
-      "url": "https://www.youtube.com/watch?v=0VKLROkSmM8",
-      "videoId": "0VKLROkSmM8"
-    },
-    {
       "channel": "The Smile Brothers",
       "title": "Fruits popsicles| healthy fruits songs for children 🍎 🍌 🍉",
       "published": "2026-12-17T20:35:19+00:00",
@@ -1154,13 +1175,6 @@
       "published": "2026-12-17T14:00:08+00:00",
       "url": "https://www.youtube.com/watch?v=OUkVaHNzNwY",
       "videoId": "OUkVaHNzNwY"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "Catchy ABC Song for Toddlers | Monster Mask Alphabet A to Z | Uppercase & Lowercase | Learn ABCs",
-      "published": "2026-12-17T13:15:14+00:00",
-      "url": "https://www.youtube.com/watch?v=hKZzGOZRvig",
-      "videoId": "hKZzGOZRvig"
     },
     {
       "channel": "Kidz Toons",
@@ -1380,13 +1394,6 @@
       "videoId": "A6hIOWVdxYA"
     },
     {
-      "channel": "Pinky Corner",
-      "title": "ABC Song for Kids | Learn Uppercase Letters A–Z | Fun Alphabet Song with Music & Animations",
-      "published": "2026-12-15T08:38:59+00:00",
-      "url": "https://www.youtube.com/watch?v=cwwVPAEvkjw",
-      "videoId": "cwwVPAEvkjw"
-    },
-    {
       "channel": "Cocomelon – Nursery Rhymes",
       "title": "Baa Baa Black Sheep | Grandpa's Colorful Sheep Escape! | CoComelon Nursery Rhymes & Kids Songs",
       "published": "2026-12-15T08:00:27+00:00",
@@ -1518,13 +1525,6 @@
       "published": "2026-12-13T10:30:01+00:00",
       "url": "https://www.youtube.com/watch?v=PVZisn8ft70",
       "videoId": "PVZisn8ft70"
-    },
-    {
-      "channel": "Little Baby Bum",
-      "title": "12 Days Of Christmas 🎄 #short #LBB #nurseryrhymes",
-      "published": "2026-12-13T08:45:10+00:00",
-      "url": "https://www.youtube.com/watch?v=0_jMf5gJqpo",
-      "videoId": "0_jMf5gJqpo"
     },
     {
       "channel": "ChuChu TV",
