@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:41:20.907Z",
+  "updated_at": "2026-12-29T23:12:51.611Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 25,
@@ -9,8 +9,29 @@
   ],
   "videos": [
     {
+      "channel": "Bee TV",
+      "title": "Whatever HE Says Is TRUE… Even in the Rain ☀️🌧️",
+      "published": "2026-12-29T22:58:08+00:00",
+      "url": "https://www.youtube.com/watch?v=vuUTQ0iI2IU",
+      "videoId": "vuUTQ0iI2IU"
+    },
+    {
       "channel": "ABC Luma",
-      "title": "Sponge ABC Song for Toddlers | A to Z Sponge Design Alphabet | Uppercase & Lowercase | Amazing Song",
+      "title": "Sponge ABC Song Shorts | Fun Uppercase & Lowercase Alphabet A-Z #abcsong #learnabc #abcs #abcd",
+      "published": "2026-12-29T22:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=Ciq35bvOi4E",
+      "videoId": "Ciq35bvOi4E"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "ALL MONEY Gets CUT IN HALF at Sundown… ✂️💰",
+      "published": "2026-12-29T19:54:30+00:00",
+      "url": "https://www.youtube.com/watch?v=SPWuUxw96sE",
+      "videoId": "SPWuUxw96sE"
+    },
+    {
+      "channel": "ABC Luma",
+      "title": "Sponge ABC Song for Toddlers | A to Z Sponge Design Alphabet | Uppercase & Lowercase | Learn ABCs",
       "published": "2026-12-29T13:15:24+00:00",
       "url": "https://www.youtube.com/watch?v=vJKAAcWIfnM",
       "videoId": "vJKAAcWIfnM"
@@ -772,25 +793,11 @@
       "videoId": "igeq2D13CSw"
     },
     {
-      "channel": "Bee TV",
-      "title": "I'm the ONLY HUMAN in a Town of ROBOTS… and My Stomach Growls 🤖",
-      "published": "2026-12-23T22:27:25+00:00",
-      "url": "https://www.youtube.com/watch?v=pkZ0f-SBdRI",
-      "videoId": "pkZ0f-SBdRI"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Gumball ABC Song Shorts | Small Letters a to z for Toddlers #abcsong #learnabc #alphabet #abcs #abcd",
       "published": "2026-12-23T22:00:03+00:00",
       "url": "https://www.youtube.com/watch?v=0Udk9heIdF0",
       "videoId": "0Udk9heIdF0"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "I Simulated 1,000 Early Birds vs 1,000 Night Owls for 1,000 Years",
-      "published": "2026-12-23T19:04:09+00:00",
-      "url": "https://www.youtube.com/watch?v=v2ESVh65YqI",
-      "videoId": "v2ESVh65YqI"
     },
     {
       "channel": "Pinky Corner",
@@ -889,13 +896,6 @@
       "published": "2026-12-22T22:00:19+00:00",
       "url": "https://www.youtube.com/watch?v=0uBFkVgRwDk",
       "videoId": "0uBFkVgRwDk"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "ABC Song for Toddlers | A to Z Telephone Alphabet | Uppercase & Lowercase Letters | Learn ABCs Kids",
-      "published": "2026-12-22T13:35:02+00:00",
-      "url": "https://www.youtube.com/watch?v=y7Xd1rg1th8",
-      "videoId": "y7Xd1rg1th8"
     },
     {
       "channel": "NVN KIDS TV",
