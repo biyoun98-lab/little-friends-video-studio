@@ -1,12 +1,34 @@
 {
-  "updated_at": "2026-12-28T15:48:37.884Z",
+  "updated_at": "2026-12-29T01:33:25.590Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
-  "channels_ok": 26,
+  "channels_ok": 25,
   "channels_failed": [
-    "Playful Animals"
+    "Playful Animals",
+    "The Smile Brothers"
   ],
   "videos": [
+    {
+      "channel": "ABC Luma",
+      "title": "a Transforms into Every Letter | 2x Speed ABC Song Lowercase Letters #abcsong #alphabetsong #abcs",
+      "published": "2026-12-29T00:45:09+00:00",
+      "url": "https://www.youtube.com/watch?v=OJC1t05RwCQ",
+      "videoId": "OJC1t05RwCQ"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "Play in the Mud! 🦠 | Germs Hiding in Mud #shorts",
+      "published": "2026-12-28T18:36:05+00:00",
+      "url": "https://www.youtube.com/watch?v=IvC88dRq3Sw",
+      "videoId": "IvC88dRq3Sw"
+    },
+    {
+      "channel": "Bee TV",
+      "title": "Nobody Grows… Except ME 📏",
+      "published": "2026-12-28T18:24:45+00:00",
+      "url": "https://www.youtube.com/watch?v=HLIeMRZUO_k",
+      "videoId": "HLIeMRZUO_k"
+    },
     {
       "channel": "Super Simple Songs",
       "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
@@ -155,11 +177,11 @@
       "videoId": "kPIJELlhr3o"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Where is my body song?",
-      "published": "2026-12-27T16:55:14+00:00",
-      "url": "https://www.youtube.com/watch?v=1nKQOncdpHk",
-      "videoId": "1nKQOncdpHk"
+      "channel": "Bunny ABC Kids",
+      "title": "“Mommy Is Sick! ❤️ BOBO & BUNNY Take Care of Mommy | Kids Learn Kindness”#shortsfeed",
+      "published": "2026-12-27T13:43:26+00:00",
+      "url": "https://www.youtube.com/watch?v=UYT4gWCPtU4",
+      "videoId": "UYT4gWCPtU4"
     },
     {
       "channel": "ABC Luma",
@@ -188,6 +210,13 @@
       "published": "2026-12-27T13:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=Jm9MQ21ClfA",
       "videoId": "Jm9MQ21ClfA"
+    },
+    {
+      "channel": "Bunny ABC Kids",
+      "title": "“Mommy Is Tired After Shopping! 🛍️ BOBO & BUNNY Help Mommy ❤️”#shorts",
+      "published": "2026-12-27T12:57:21+00:00",
+      "url": "https://www.youtube.com/watch?v=v6eyOU7w-h4",
+      "videoId": "v6eyOU7w-h4"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -421,20 +450,6 @@
       "videoId": "bolRGhoSRnw"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Bath Time in the swimming pool | kids song",
-      "published": "2026-12-26T00:32:47+00:00",
-      "url": "https://www.youtube.com/watch?v=u7SDTikiQH0",
-      "videoId": "u7SDTikiQH0"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "BOBO Sleeps Too Late and Wakes Up Late! 😴 | Healthy Sleep Habits for Kids”",
-      "published": "2026-12-26T00:01:40+00:00",
-      "url": "https://www.youtube.com/watch?v=vI85ThYfdqQ",
-      "videoId": "vI85ThYfdqQ"
-    },
-    {
       "channel": "ABC Luma",
       "title": "Bright Winter Alphabet | Small Letters a to z | ABC Song for Kids #abcsong #alphabetsong #abcs #abcd",
       "published": "2026-12-25T22:00:37+00:00",
@@ -454,13 +469,6 @@
       "published": "2026-12-25T15:29:29+00:00",
       "url": "https://www.youtube.com/watch?v=23r2Ii328xg",
       "videoId": "23r2Ii328xg"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "Bedtime Routine for Kids! 🌙 | BOBO & BUNNY Learn Healthy Sleep Habits”",
-      "published": "2026-12-25T15:12:05+00:00",
-      "url": "https://www.youtube.com/watch?v=KDfIE_5caqg",
-      "videoId": "KDfIE_5caqg"
     },
     {
       "channel": "ABC Luma",
@@ -552,13 +560,6 @@
       "published": "2026-12-25T08:00:02+00:00",
       "url": "https://www.youtube.com/watch?v=PVplDtgQOCg",
       "videoId": "PVplDtgQOCg"
-    },
-    {
-      "channel": "Bunny ABC Kids",
-      "title": "“Why Should Kids Wash Their Hands? 🧼 | Clean Hands, Healthy Kids!”",
-      "published": "2026-12-25T07:45:56+00:00",
-      "url": "https://www.youtube.com/watch?v=ejepTRefhCY",
-      "videoId": "ejepTRefhCY"
     },
     {
       "channel": "Indra Bikin Rusuh",
@@ -687,25 +688,11 @@
       "videoId": "eutKyzHNC60"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Don't Lie | Always Tell the Truth Song",
-      "published": "2026-12-24T03:49:43+00:00",
-      "url": "https://www.youtube.com/watch?v=aM_3KLUbgtA",
-      "videoId": "aM_3KLUbgtA"
-    },
-    {
       "channel": "Bee TV",
       "title": "a GIANT Smashes the WEAKER Island Every Spring 🗿🏝️",
       "published": "2026-12-24T01:47:06+00:00",
       "url": "https://www.youtube.com/watch?v=_koB-jUaneM",
       "videoId": "_koB-jUaneM"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Sick Song | Nursery Rhymes",
-      "published": "2026-12-24T01:06:53+00:00",
-      "url": "https://www.youtube.com/watch?v=dh_BSEjhqZQ",
-      "videoId": "dh_BSEjhqZQ"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -755,20 +742,6 @@
       "published": "2026-12-23T15:46:23+00:00",
       "url": "https://www.youtube.com/watch?v=Lg0Ncr-mkm4",
       "videoId": "Lg0Ncr-mkm4"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Baby shark Dance and more",
-      "published": "2026-12-23T15:32:52+00:00",
-      "url": "https://www.youtube.com/watch?v=jIwqJaBaF0w",
-      "videoId": "jIwqJaBaF0w"
-    },
-    {
-      "channel": "Bee TV",
-      "title": "I'm the ONLY ONE With a SHADOW… and Nobody Knows 👤",
-      "published": "2026-12-23T14:45:24+00:00",
-      "url": "https://www.youtube.com/watch?v=bzRXksaDQlo",
-      "videoId": "bzRXksaDQlo"
     },
     {
       "channel": "Kiddies Kito World",
@@ -974,13 +947,6 @@
       "videoId": "dPzg71xBvag"
     },
     {
-      "channel": "ABC Luma",
-      "title": "Learn ABCs | Origami Paper Uppercase & Lowercase Alphabet Song A-Z for Toddlers & Kids",
-      "published": "2026-12-21T13:15:31+00:00",
-      "url": "https://www.youtube.com/watch?v=H7-Y82j4iR4",
-      "videoId": "H7-Y82j4iR4"
-    },
-    {
       "channel": "Little Baby Bum",
       "title": "Deck The Halls🎄🎵 Best Christmas Songs | Little Baby Bum",
       "published": "2026-12-21T13:00:57+00:00",
@@ -1121,13 +1087,6 @@
       "videoId": "eP34ly9uu6k"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Boo Boo Song | Nursery Rhyme for children",
-      "published": "2026-12-20T05:38:59+00:00",
-      "url": "https://www.youtube.com/watch?v=XGVIcjYxGcc",
-      "videoId": "XGVIcjYxGcc"
-    },
-    {
       "channel": "Pinkfong – Baby Shark",
       "title": "[Best of 2026] Pinkfong's New Christmas Hits | Celebrate Christmas with Kids | Pinkfong Official",
       "published": "2026-12-19T23:00:26+00:00",
@@ -1196,13 +1155,6 @@
       "published": "2026-12-19T04:30:37+00:00",
       "url": "https://www.youtube.com/watch?v=g8bTCCcdXh0",
       "videoId": "g8bTCCcdXh0"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "ABC Alphabet Song  | learn letters A to Z | Let's Learn ABC Together.",
-      "published": "2026-12-18T23:59:57+00:00",
-      "url": "https://www.youtube.com/watch?v=UVCQmIPDAYE",
-      "videoId": "UVCQmIPDAYE"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -1303,25 +1255,11 @@
       "videoId": "SN2ZJC-1tiI"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Dinosaurs math adventure song | Learn to count Nursery Rhymes",
-      "published": "2026-12-18T05:47:14+00:00",
-      "url": "https://www.youtube.com/watch?v=sS9X0-VLGDM",
-      "videoId": "sS9X0-VLGDM"
-    },
-    {
       "channel": "Pinkfong – Baby Shark",
       "title": "[🎅 NEW] Achoo! Santa Caught a Cold! | Boo Boo Song | Pinkfong Official",
       "published": "2026-12-17T23:00:00+00:00",
       "url": "https://www.youtube.com/watch?v=3XYAhkVS1Bk",
       "videoId": "3XYAhkVS1Bk"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Fruits popsicles| healthy fruits songs for children 🍎 🍌 🍉",
-      "published": "2026-12-17T20:35:19+00:00",
-      "url": "https://www.youtube.com/watch?v=U4hb53BP4EY",
-      "videoId": "U4hb53BP4EY"
     },
     {
       "channel": "Jad Learning World",
@@ -1492,13 +1430,6 @@
       "videoId": "gkjd1OXMBy8"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "ABC Phonics Song | A is for Apple | Alphabet Song Nursery Rhymes",
-      "published": "2026-12-15T13:06:57+00:00",
-      "url": "https://www.youtube.com/watch?v=zbemWytHBlE",
-      "videoId": "zbemWytHBlE"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "నిజాయితీ గల కోతి 🐵❤️ పర్సు తిరిగి ఇచ్చిన బంటీ! |Telugu Moral Stories for Kids #shorts #motivation",
       "published": "2026-12-15T12:40:04+00:00",
@@ -1525,13 +1456,6 @@
       "published": "2026-12-15T07:00:13+00:00",
       "url": "https://www.youtube.com/watch?v=SDiJ40lCPgw",
       "videoId": "SDiJ40lCPgw"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Extreme Hide And Seek Challenge at the playground 🛝",
-      "published": "2026-12-15T02:24:04+00:00",
-      "url": "https://www.youtube.com/watch?v=gTK_padAldE",
-      "videoId": "gTK_padAldE"
     },
     {
       "channel": "BabyBus",
@@ -1625,13 +1549,6 @@
       "videoId": "xlGv9ME4IzA"
     },
     {
-      "channel": "The Smile Brothers",
-      "title": "Big, Medium and small plate challenge",
-      "published": "2026-12-13T04:08:21+00:00",
-      "url": "https://www.youtube.com/watch?v=iex6-vekb8M",
-      "videoId": "iex6-vekb8M"
-    },
-    {
       "channel": "NVN KIDS TV",
       "title": "🦁సింహాన్ని ఓడించిన తెలివైన కుందేలు🐰| Lion and Rabbit Moral Story | Telugu Neethi Kathalu #motivation",
       "published": "2026-12-13T01:53:02+00:00",
@@ -1686,13 +1603,6 @@
       "published": "2026-12-12T04:30:16+00:00",
       "url": "https://www.youtube.com/watch?v=bpDKDfhCHJQ",
       "videoId": "bpDKDfhCHJQ"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Clean up song for children",
-      "published": "2026-12-11T21:19:30+00:00",
-      "url": "https://www.youtube.com/watch?v=xDdv5csk9U8",
-      "videoId": "xDdv5csk9U8"
     },
     {
       "channel": "MoodNMotion",
@@ -1784,20 +1694,6 @@
       "published": "2026-12-09T07:00:02+00:00",
       "url": "https://www.youtube.com/watch?v=5NyQrxD7QyI",
       "videoId": "5NyQrxD7QyI"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Don’t Be Afraid Song",
-      "published": "2026-12-09T03:20:55+00:00",
-      "url": "https://www.youtube.com/watch?v=AFCNj4qhjTA",
-      "videoId": "AFCNj4qhjTA"
-    },
-    {
-      "channel": "The Smile Brothers",
-      "title": "Be brave, Do not fear | song for kids | pre-school & Kindergarten",
-      "published": "2026-12-09T03:16:54+00:00",
-      "url": "https://www.youtube.com/watch?v=_UoMukpK80I",
-      "videoId": "_UoMukpK80I"
     },
     {
       "channel": "ChuChu TV",
@@ -2375,7 +2271,7 @@
     },
     {
       "channel": "Jad Learning World",
-      "title": "أغنية فلفول للأطفال 🦔 | تعلّم المساحة الشخصية | الصداقة والاحترام",
+      "title": "هل يعرف طفلك معنى المساحة الشخصية؟ أغنية فلفول ستساعدك!",
       "published": "2026-11-14T19:30:22+00:00",
       "url": "https://www.youtube.com/watch?v=x5pbLMu1K00",
       "videoId": "x5pbLMu1K00"
