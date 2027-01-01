@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:39:48.154Z",
+  "updated_at": "2027-01-01T23:21:22.124Z",
   "source": "YouTube public RSS feeds",
   "channels_total": 27,
   "channels_ok": 25,
@@ -8,6 +8,20 @@
     "The Smile Brothers"
   ],
   "videos": [
+    {
+      "channel": "ABC Luma",
+      "title": "A Transforms into All Alphabet Letters | 2x Speed ABC Song A–Z #abcsong #alphabetsong #abcs #abcd",
+      "published": "2027-01-01T22:00:07+00:00",
+      "url": "https://www.youtube.com/watch?v=hQ3vR6BwrlA",
+      "videoId": "hQ3vR6BwrlA"
+    },
+    {
+      "channel": "Jad Learning World",
+      "title": "تعليم الساعة للأطفال 🫧 لحية جاد المضحكة",
+      "published": "2027-01-01T18:00:22+00:00",
+      "url": "https://www.youtube.com/watch?v=iHM-C8ZqFv4",
+      "videoId": "iHM-C8ZqFv4"
+    },
     {
       "channel": "Bunny ABC Kids",
       "title": "BOBO & BUNNY Rescue a Little Fish! 🐟 Then Wash Their Hands! 🧼 | Kids Safety #shorts",
@@ -24,7 +38,7 @@
     },
     {
       "channel": "Kidz Toons",
-      "title": "Why You Should Wash Between Your Fingers! 🫧🧤 #healthytips #kids #shorts",
+      "title": "What Happens When Germs Hide Between Your Fingers? 🫧✨ #shorts",
       "published": "2027-01-01T13:00:23+00:00",
       "url": "https://www.youtube.com/watch?v=UNAgkMMljTQ",
       "videoId": "UNAgkMMljTQ"
@@ -343,13 +357,6 @@
       "published": "2026-12-30T14:39:32+00:00",
       "url": "https://www.youtube.com/watch?v=RCcv5SvbUBo",
       "videoId": "RCcv5SvbUBo"
-    },
-    {
-      "channel": "Super Simple Songs",
-      "title": "🔴 Celebrate the Holidays With Super Simple Live 🎄 | Best Christmas Kids Songs | Super Simple Songs",
-      "published": "2026-12-30T14:30:30+00:00",
-      "url": "https://www.youtube.com/watch?v=TpIUuRa9BFI",
-      "videoId": "TpIUuRa9BFI"
     },
     {
       "channel": "Bumble Bloom Kids",
@@ -826,13 +833,6 @@
       "published": "2026-12-25T22:00:37+00:00",
       "url": "https://www.youtube.com/watch?v=DmChqZD3AAU",
       "videoId": "DmChqZD3AAU"
-    },
-    {
-      "channel": "ABC Luma",
-      "title": "Bright ABC Song for Toddlers | A to Z Winter Alphabet | Uppercase & Lowercase Letters",
-      "published": "2026-12-25T14:33:23+00:00",
-      "url": "https://www.youtube.com/watch?v=OAI_kdLczV8",
-      "videoId": "OAI_kdLczV8"
     },
     {
       "channel": "Pinky Corner",
@@ -2298,13 +2298,6 @@
       "videoId": "DBlw4z1RvTU"
     },
     {
-      "channel": "Jad Learning World",
-      "title": "هل يعرف طفلك معنى المساحة الشخصية؟ أغنية فلفول ستساعدك!",
-      "published": "2026-11-14T19:30:22+00:00",
-      "url": "https://www.youtube.com/watch?v=x5pbLMu1K00",
-      "videoId": "x5pbLMu1K00"
-    },
-    {
       "channel": "ZOOZIVA TV",
       "title": "Funny Baby Moments with Cat & Dog🐶👶| Non Stop BabyLaughing & Giggles | CutePuppies & Kittens",
       "published": "2026-11-14T11:30:01+00:00",
@@ -2548,6 +2541,13 @@
       "published": "2026-08-20T14:00:14+00:00",
       "url": "https://www.youtube.com/watch?v=LLgTFZP3IQQ",
       "videoId": "LLgTFZP3IQQ"
+    },
+    {
+      "channel": "Super Simple Songs",
+      "title": "Put on Your Shoes | Featuring Tobee and the Super Simple Puppets! | Super Simple Songs",
+      "published": "2026-08-13T14:00:02+00:00",
+      "url": "https://www.youtube.com/watch?v=YaFSwBg1qvg",
+      "videoId": "YaFSwBg1qvg"
     },
     {
       "channel": "Ms Rachel – Toddler Learning Videos",
